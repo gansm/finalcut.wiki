@@ -26,8 +26,8 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
-*(Note: Use mouse or <kbd>Shift</kbd>+<kbd>F10</kbd> or
-<kbd>Ctrl</kbd>+<kbd>^</kbd> to close the dialog)*
+*(Note: You can close the dialog with the mouse, 
+<kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
 
 After entering the source code in *dialog.cpp* you can compile
@@ -96,3 +96,4 @@ The last line calls `exec()` to start the application and return
 the result to the operating system. The started application enters
 the main event loop. This loop does not end until the window is
 not closed.
+
