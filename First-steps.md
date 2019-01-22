@@ -3,7 +3,8 @@ First steps with the Final Cut widget toolkit
 =============================================
 
 
-### How to use the library
+How to use the library
+----------------------
 
 At the beginning of this introduction to the Final Cut
 we will start with a small example.
@@ -36,8 +37,8 @@ g++ -O2 -lfinal dialog.cpp -o dialog
 ```
 
 
-### How it works
-
+How it works
+------------
 
 ```cpp
 #include <final/final.h>
