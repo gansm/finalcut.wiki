@@ -517,7 +517,7 @@ int main (int argc, char* argv[])
 After entering the source code in *callback-lambda.cpp* you can compile
 the above program with gcc:
 ```cpp
-g++ -O2 -lfinal callback-lambda.cpp -o callback-lambda
+g++ -O2 -lfinal -std=c++11 callback-lambda.cpp -o callback-lambda
 ```
 &nbsp;
 
