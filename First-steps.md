@@ -857,8 +857,8 @@ requires it. You can controll this behavior by the two methods
 `setHorizontalScrollBarMode()` and `setVerticalScrollBarMode()`.
 
 ```cpp
-setHorizontalScrollBarMode (fc::scrollBarMode)
-setVerticalScrollBarMode (fc::scrollBarMode)
+setHorizontalScrollBarMode (fc::scrollBarMode);
+setVerticalScrollBarMode (fc::scrollBarMode);
 ```
 
 You pass the scroll bar visibility mode as a value of the enum type 
