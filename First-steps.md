@@ -2,24 +2,6 @@
 First steps with the Final Cut widget toolkit 
 =============================================
 
-Table of Contents
------------------
-
-<!-- TOC -->
-- [How to use the library](#how-to-use-the-library)
-- [Memory Management](#memory-management)
-- [Event Processing](#event-processing)
-  - [Event handler reimplementation](#event-handler-reimplementation)
-- [Signals and Callbacks](#signals-and-callbacks)
-  - [Default signals](#the-final-cut-widgets-emit-the-following-default-signals)
-- [Callback function](#example-of-a-callback-function)
-- [Callback lambda expression](#example-of-an-lambda-expression-callback)
-- [Callback method](#example-of-a-callback-function)
-- [Custom signals](#send-custom-signals)
-- [Dynamic layout](#dynamic-layout)
-<!-- /TOC -->
-
-
 How to use the library
 ----------------------
 
