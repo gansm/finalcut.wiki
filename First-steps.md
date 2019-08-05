@@ -271,7 +271,7 @@ class dialogWidget : public FDialog
     }
 
   private:
-    virtual void onTimer (FTimerEvent* ev) override
+    void onTimer (FTimerEvent* ev) override
     {
       if ( id == ev->getTimerId() && n < 9999999999 )
       {
@@ -776,7 +776,7 @@ class dialogWidget : public FDialog
       input.setY (ly, false);
     }
 
-    virtual void adjustSize() override
+    void adjustSize() override
     {
       // Calling super class method adjustSize()
       FDialog::adjustSize();
@@ -784,14 +784,14 @@ class dialogWidget : public FDialog
       centerDialog();
     }
 
-    virtual void setSize (const FSize& size, bool) override
+    void setSize (const FSize& size, bool) override
     {
       // Calling super class methods setSize() + adjustSize()
       FDialog::setSize (size, false);
       FDialog::adjustSize();
     }
 
-    virtual void draw() override
+    void draw() override
     {
       adjustWidgets();  // Adjust widgets before drawing 
 
