@@ -401,7 +401,7 @@ use `delCallbacks()` to remove all existing callbacks from an object.
   <dd>"clicked"<br />"toggled"</dd>
 
   <dt>FWidget</dt>
-  <dd>"destroy"</dd>
+  <dd>"mouse-press"<br />"mouse-release"<br />"destroy"</dd>
 </dl>
 
 &nbsp;
