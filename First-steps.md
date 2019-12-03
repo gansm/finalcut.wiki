@@ -391,6 +391,9 @@ use `delCallbacks()` to remove all existing callbacks from an object.
   <dt>FScrollbar</dt>
   <dd>"change-value"</dd>
 
+  <dt>FSpinBox</dt>
+  <dd>"changed"</dd>
+
   <dt>FStatusBar</dt>
   <dd>"activate"</dd>
 
