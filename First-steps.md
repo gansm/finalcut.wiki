@@ -721,7 +721,7 @@ Widget layout
 The positioning of a widget in the terminal works via a coordinate system. It consists of x characters in the horizontal and y characters in the vertical. The upper left corner has the coordinates (1, 1). With the commands getDesktopWidth() and getDesktopHeight(), the width and height of the terminal get retrieved. These two values result in the position of the lower right terminal corner. The position of a widget is retrievable with getX(), getY(), and getPos() or is definable with setX(), setY(), and setPos(). The data type for each coordinate is an int. All positions represent an FPoint() object. The positioning of the widget is always relative to its parent widget. The top parent widget in a chain of children contains the terminal desktop. There the absolute terminal positions are still identical to the relative positions (getPos == get_Term_Pos). In the case of a child widget, the positioning is corresponding to the upper left corner of the parent widget plus a possible padding space (can be determined with getLeftPadding() and getTopPadding()). If you want to ignore padding spaces, you must force this with the ignorePadding() method.
 
 <figure class="image">
-  <img src="doc/widget-coordinates.svg" alt="widget-coordinates">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates">
   <figcaption>Figure 1.  Widget coordinates</figcaption>
 </figure>
 
@@ -751,7 +751,7 @@ Corresponding padding space ensures the correct distance here. The padding space
 	widget height = top padding + client height + bottom padding
 
 <figure class="image">
-  <img src="doc/widget-lengths.svg" alt="widget-lengths">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths">
   <figcaption>Figure 2.  Width and height of a widget</figcaption>
 </figure>
 
@@ -782,7 +782,7 @@ If you are only interested in the size of a widget, you can also use the method 
 The position of a shadow is outside the widget. The shadow size itself as FSize() object is retrievable via the getShadow() method. You can set the widget shadow size with the setShadowSize() method. If you want to get the geometry values of a widget, including its shadow, you can use the method getGeometryWithShadow() from the FWidget class. If you want to have the entire geometry with shadow for the absolute geometry values as a FRect object, you can call the method getTermGeometryWithShadow().
 
 <figure class="image">
-  <img src="doc/widget-geometry.svg" alt="widget-geometry">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry">
   <figcaption>Figure 3.  Geometry of widgets</figcaption>
 </figure>
 
