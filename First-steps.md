@@ -724,6 +724,7 @@ The positioning of a widget in the terminal works via a coordinate system. It co
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates">
   <figcaption>Figure 1.  Widget coordinates</figcaption>
 </figure>
+<br/><br/>
 
 ```cpp
 int              getX() const;
@@ -754,6 +755,7 @@ Corresponding padding space ensures the correct distance here. The padding space
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths">
   <figcaption>Figure 2.  Width and height of a widget</figcaption>
 </figure>
+<br/><br/>
 
 ```cpp
 std::size_t    getWidth() const;
@@ -785,7 +787,7 @@ The position of a shadow is outside the widget. The shadow size itself as FSize(
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry">
   <figcaption>Figure 3.  Geometry of widgets</figcaption>
 </figure>
-
+<br/><br/>
 
 ```cpp
 const FSize    getSize() const;
