@@ -738,7 +738,7 @@ virtual void     setY (int y, bool adjust = true);
 virtual void     setPos (const Fpoint& p, bool adjust = true);
 ```
 
-If you set the value of adjust to false when calling setX(), setY(), or setPos(), this will prevent the explicit call of adjustSize() afterward.  This is important to avoid adjustSize() loops or to block the adjustSize() call from being repeated unnecessarily often.
+If you set the value of `adjust` to `false` when calling `setX()`, `setY()`, or `setPos()`, this will prevent the explicit call of `adjustSize()` afterward.  This is important to avoid `adjustSize()` loops or to block the `adjustSize()` call from being repeated unnecessarily often.
 
 
 ### Lengths ###
