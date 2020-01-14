@@ -813,7 +813,7 @@ void           setRightPadding (int right, bool adjust = true);
 If the value of `adjust` is set to `false` for `setWidth()`, 
 `setHeight()`, `setTopPadding()`, `setLeftPadding()`, 
 `setBottomPadding()` or `setRightPadding()`, then `adjustSize()` is 
-not explicitly called afterwards. This is important to prevent 
+not explicitly called afterward. This is important to prevent 
 `adjustSize()` loops or to avoid that `adjustSize()` is called 
 unnecessarily often.
 
