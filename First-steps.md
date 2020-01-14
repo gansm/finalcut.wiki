@@ -743,11 +743,14 @@ If you set the value of `adjust` to `false` when calling `setX()`, `setY()`, or 
 
 ### Lengths ###
 
-The dimensions of a widget can be retrieved and defined separately in width and height. The methods getWidth() and getHeight() respectively setWidth() and setHeight() are used for this. Because a length cannot be negative, all lengths are of type std::size_t. 
-The maximum size of a child widget automatically results from the size of the parent widget, which is retrievable with getClientWidth() and getClientHeight(). Some widgets have a border, a title bar, or both, which can reduce the maximum size of the child widget.
-	widget width >= client widget width
-	widget height >= client widget height
-Corresponding padding space ensures the correct distance here. The padding space can be retrieved separately for all four sides with the widget methods getTopPadding(), getLeftPadding(), getBottomPadding(), and getRightPadding(). You can set the required padding space for the widget using the setTopPadding(), setLeftPadding(), setBottomPadding() and setRightPadding() methods.
+The dimensions of a widget can be retrieved and defined separately in width and height. The methods `getWidth()` and `getHeight()` respectively `setWidth()` and `setHeight()` are used for this. Because a length cannot be negative, all lengths are of type `std::size_t`. 
+The maximum size of a child widget automatically results from the size of the parent widget, which is retrievable with `getClientWidth()` and `getClientHeight()`. Some widgets have a border, a title bar, or both, which can reduce the maximum size of the child widget.
+
+	widget width ≥ client widget width
+	widget height ≥ client widget height
+
+Corresponding padding space ensures the correct distance here. The padding space can be retrieved separately for all four sides with the widget methods `getTopPadding()`, `getLeftPadding()`, `getBottomPadding()`, and `getRightPadding()`. You can set the required padding space for the widget using the `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` and `setRightPadding()` methods.
+
 	widget width = left padding + client width + right padding
 	widget height = top padding + client height + bottom padding
 
