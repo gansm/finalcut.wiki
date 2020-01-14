@@ -746,12 +746,12 @@ If you set the value of `adjust` to `false` when calling `setX()`, `setY()`, or 
 The dimensions of a widget can be retrieved and defined separately in width and height. The methods `getWidth()` and `getHeight()` respectively `setWidth()` and `setHeight()` are used for this. Because a length cannot be negative, all lengths are of type `std::size_t`. 
 The maximum size of a child widget automatically results from the size of the parent widget, which is retrievable with `getClientWidth()` and `getClientHeight()`. Some widgets have a border, a title bar, or both, which can reduce the maximum size of the child widget.
 
-&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width ≥ client widget width
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width ≥ client widget width<br />
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height ≥ client widget height
 
 Corresponding padding space ensures the correct distance here. The padding space can be retrieved separately for all four sides with the widget methods `getTopPadding()`, `getLeftPadding()`, `getBottomPadding()`, and `getRightPadding()`. You can set the required padding space for the widget using the `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` and `setRightPadding()` methods.
 
-&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width = left padding + client width + right padding
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width = left padding + client width + right padding<br />
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height = top padding + client height + bottom padding
 
 <figure class="image">
