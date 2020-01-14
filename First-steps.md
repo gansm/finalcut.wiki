@@ -746,13 +746,13 @@ If you set the value of `adjust` to `false` when calling `setX()`, `setY()`, or 
 The dimensions of a widget can be retrieved and defined separately in width and height. The methods `getWidth()` and `getHeight()` respectively `setWidth()` and `setHeight()` are used for this. Because a length cannot be negative, all lengths are of type `std::size_t`. 
 The maximum size of a child widget automatically results from the size of the parent widget, which is retrievable with `getClientWidth()` and `getClientHeight()`. Some widgets have a border, a title bar, or both, which can reduce the maximum size of the child widget.
 
-	widget width ≥ client widget width
-	widget height ≥ client widget height
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width ≥ client widget width
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height ≥ client widget height
 
 Corresponding padding space ensures the correct distance here. The padding space can be retrieved separately for all four sides with the widget methods `getTopPadding()`, `getLeftPadding()`, `getBottomPadding()`, and `getRightPadding()`. You can set the required padding space for the widget using the `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` and `setRightPadding()` methods.
 
-	widget width = left padding + client width + right padding
-	widget height = top padding + client height + bottom padding
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width = left padding + client width + right padding
+&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height = top padding + client height + bottom padding
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths">
@@ -777,7 +777,7 @@ void           setBottomPadding (int bottom, bool adjust = true);
 void           setRightPadding (int right, bool adjust = true);
 ```
 
-If the value of adjust is set to false for setWidth(), setHeight(), setTopPadding(), setLeftPadding(), setBottomPadding() or setRightPadding(), then adjustSize() is not explicitly called afterwards. This is important to prevent adjustSize() loops or to avoid that adjustSize() is called unnecessarily often.
+If the value of `adjust` is set to `false` for `setWidth()`, `setHeight()`, `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` or `setRightPadding()`, then `adjustSize()` is not explicitly called afterwards. This is important to prevent `adjustSize()` loops or to avoid that `adjustSize()` is called unnecessarily often.
 
 
 ### Areas ###
