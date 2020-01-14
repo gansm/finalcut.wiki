@@ -782,9 +782,24 @@ If the value of `adjust` is set to `false` for `setWidth()`, `setHeight()`, `set
 
 ### Areas ###
 
-The terminal area in which a widget appears determines its geometry. The geometry of a widget is composed of its position and its size. A widget position is always of object type FPoint() and a widget size of type FSize(). The widget geometry can get as FRect object via the widget method getGeometry() and set with the method setGeometry(). The getTermGeometry() method gets the total values of the terminal geometry.
-If you are only interested in the size of a widget, you can also use the method getSize(). To set the widget size, you can use the method setSize().
-The position of a shadow is outside the widget. The shadow size itself as FSize() object is retrievable via the getShadow() method. You can set the widget shadow size with the setShadowSize() method. If you want to get the geometry values of a widget, including its shadow, you can use the method getGeometryWithShadow() from the FWidget class. If you want to have the entire geometry with shadow for the absolute geometry values as a FRect object, you can call the method getTermGeometryWithShadow().
+The terminal area in which a widget appears determines its geometry. 
+The geometry of a widget is composed of its position and its size. 
+A widget position is always of object type `FPoint()` and a widget 
+size of type `FSize()`. The widget geometry can get as `FRect` object
+ via the widget method `getGeometry()` and set with the method 
+`setGeometry()`. The `getTermGeometry()` method gets the total values 
+of the terminal geometry.
+If you are only interested in the size of a widget, you can also use 
+the method `getSize()`. To set the widget size, you can use the method 
+`setSize()`.
+The position of a shadow is outside the widget. The shadow size itself 
+as `FSize()` object is retrievable via the `getShadow()` method. You 
+can set the widget shadow size with the `setShadowSize()` method. If 
+you want to get the geometry values of a widget, including its shadow, 
+you can use the method `getGeometryWithShadow()` from the FWidget 
+class. If you want to have the entire geometry with shadow for the 
+absolute geometry values as a `FRect` object, you can call the method 
+`getTermGeometryWithShadow()`.
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry">
@@ -805,7 +820,11 @@ virtual void   setGeometry (const Fpoint& p, const FSize& s, bool adjust = true)
 virtual void   setShadowSize (const FSize& size);
 ```
 
-If you explicitly set the value of adjust to false when using the setSize(), setGeometry() or setShadowSize() mutators, the adjustSize() method is no longer called automatically. This can be used to prevent recursive adjustSize() calls or to avoid unnecessary adjustSize() calls.
+If you explicitly set the value of `adjust` to `false` when 
+using the `setSize()`, `setGeometry()` or `setShadowSize()` 
+mutators, the `adjustSize()` method is no longer called automatically. 
+This can be used to prevent recursive `adjustSize()` calls or to 
+avoid unnecessary `adjustSize()` calls.
 
 
 ### Dynamic layout ###
