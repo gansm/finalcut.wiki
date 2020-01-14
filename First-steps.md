@@ -718,7 +718,24 @@ Widget layout
 
 ### Coordinates ###
 
-The positioning of a widget in the terminal works via a coordinate system. It consists of _x_ characters in the horizontal and _y_ characters in the vertical. The upper left corner has the coordinates (1, 1). With the commands `getDesktopWidth()` and `getDesktopHeight()`, the width and height of the terminal get retrieved. These two values result in the position of the lower right terminal corner. The position of a widget is retrievable with `getX()`, `getY()`, and `getPos()` or is definable with `setX()`, `setY()`, and `setPos()`. The data type for each coordinate is an `int`. All positions represent an `FPoint()` object. The positioning of the widget is always relative to its parent widget. The top parent widget in a chain of children contains the terminal desktop. There the absolute terminal positions are still identical to the relative positions (`getPos()` = `getTermPos()`). In the case of a child widget, the positioning is corresponding to the upper left corner of the parent widget plus a possible padding space (can be determined with `getLeftPadding()` and `getTopPadding()`). If you want to ignore padding spaces, you must force this with the `ignorePadding()` method.
+The positioning of a widget in the terminal works via a coordinate 
+system. It consists of _x_ characters in the horizontal and _y_ 
+characters in the vertical. The upper left corner has the coordinates 
+(1, 1). With the commands `getDesktopWidth()` and `getDesktopHeight()`, 
+the width and height of the terminal get retrieved. These two values 
+result in the position of the lower right terminal corner. The position 
+of a widget is retrievable with `getX()`, `getY()`, and `getPos()` or 
+is definable with `setX()`, `setY()`, and `setPos()`. The data type for 
+each coordinate is an `int`. All positions represent an `FPoint()` 
+object. The positioning of the widget is always relative to its parent 
+widget. The top parent widget in a chain of children contains the 
+terminal desktop. There the absolute terminal positions are still 
+identical to the relative positions (`getPos()` = `getTermPos()`). In 
+the case of a child widget, the positioning is corresponding to the 
+upper left corner of the parent widget plus a possible padding space 
+(can be determined with `getLeftPadding()` and `getTopPadding()`). 
+If you want to ignore padding spaces, you must force this with the 
+`ignorePadding()` method.
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates">
@@ -738,18 +755,34 @@ virtual void     setY (int y, bool adjust = true);
 virtual void     setPos (const Fpoint& p, bool adjust = true);
 ```
 
-If you set the value of `adjust` to `false` when calling `setX()`, `setY()`, or `setPos()`, this will prevent the explicit call of `adjustSize()` afterward.  This is important to avoid `adjustSize()` loops or to block the `adjustSize()` call from being repeated unnecessarily often.
+If you set the value of `adjust` to `false` when calling `setX()`, 
+`setY()`, or `setPos()`, this will prevent the explicit call of 
+`adjustSize()` afterward.  This is important to avoid `adjustSize()` 
+loops or to block the `adjustSize()` call from being repeated 
+unnecessarily often.
 
 
 ### Lengths ###
 
-The dimensions of a widget can be retrieved and defined separately in width and height. The methods `getWidth()` and `getHeight()` respectively `setWidth()` and `setHeight()` are used for this. Because a length cannot be negative, all lengths are of type `std::size_t`. 
-The maximum size of a child widget automatically results from the size of the parent widget, which is retrievable with `getClientWidth()` and `getClientHeight()`. Some widgets have a border, a title bar, or both, which can reduce the maximum size of the child widget.
+The dimensions of a widget can be retrieved and defined separately in 
+width and height. The methods `getWidth()` and `getHeight()` 
+respectively `setWidth()` and `setHeight()` are used for this. Because 
+a length cannot be negative, all lengths are of type `std::size_t`. 
+The maximum size of a child widget automatically results from the size 
+of the parent widget, which is retrievable with `getClientWidth()` and 
+`getClientHeight()`. Some widgets have a border, a title bar, or both, 
+which can reduce the maximum size of the child widget.
 
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width ≥ client widget width<br />
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height ≥ client widget height
 
-Corresponding padding space ensures the correct distance here. The padding space can be retrieved separately for all four sides with the widget methods `getTopPadding()`, `getLeftPadding()`, `getBottomPadding()`, and `getRightPadding()`. You can set the required padding space for the widget using the `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` and `setRightPadding()` methods.
+Corresponding padding space ensures the correct distance here. The 
+padding space can be retrieved separately for all four sides with 
+the widget methods `getTopPadding()`, `getLeftPadding()`, 
+`getBottomPadding()`, and `getRightPadding()`. You can set the 
+required padding space for the widget using the `setTopPadding()`, 
+`setLeftPadding()`, `setBottomPadding()` and `setRightPadding()` 
+methods.
 
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget width = left padding + client width + right padding<br />
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height = top padding + client height + bottom padding
@@ -777,7 +810,12 @@ void           setBottomPadding (int bottom, bool adjust = true);
 void           setRightPadding (int right, bool adjust = true);
 ```
 
-If the value of `adjust` is set to `false` for `setWidth()`, `setHeight()`, `setTopPadding()`, `setLeftPadding()`, `setBottomPadding()` or `setRightPadding()`, then `adjustSize()` is not explicitly called afterwards. This is important to prevent `adjustSize()` loops or to avoid that `adjustSize()` is called unnecessarily often.
+If the value of `adjust` is set to `false` for `setWidth()`, 
+`setHeight()`, `setTopPadding()`, `setLeftPadding()`, 
+`setBottomPadding()` or `setRightPadding()`, then `adjustSize()` is 
+not explicitly called afterwards. This is important to prevent 
+`adjustSize()` loops or to avoid that `adjustSize()` is called 
+unnecessarily often.
 
 
 ### Areas ###
