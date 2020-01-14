@@ -726,7 +726,7 @@ the width and height of the terminal get retrieved. These two values
 result in the position of the lower right terminal corner. The position 
 of a widget is retrievable with `getX()`, `getY()`, and `getPos()` or 
 is definable with `setX()`, `setY()`, and `setPos()`. The data type for 
-each coordinate is an `int`. All positions represent an `FPoint()` 
+each coordinate is an `int`. All positions represent an `FPoint` 
 object. The positioning of the widget is always relative to its parent 
 widget. The top parent widget in a chain of children contains the 
 terminal desktop. There the absolute terminal positions are still 
@@ -822,8 +822,8 @@ unnecessarily often.
 
 The terminal area in which a widget appears determines its geometry. 
 The geometry of a widget is composed of its position and its size. 
-A widget position is always of object type `FPoint()` and a widget 
-size of type `FSize()`. The widget geometry can get as `FRect` object
+A widget position is always of object type `FPoint` and a widget 
+size of type `FSize`. The widget geometry can get as `FRect` object
  via the widget method `getGeometry()` and set with the method 
 `setGeometry()`. The `getTermGeometry()` method gets the total values 
 of the terminal geometry.
@@ -831,7 +831,7 @@ If you are only interested in the size of a widget, you can also use
 the method `getSize()`. To set the widget size, you can use the method 
 `setSize()`.
 The position of a shadow is outside the widget. The shadow size itself 
-as `FSize()` object is retrievable via the `getShadow()` method. You 
+as `FSize` object is retrievable via the `getShadow()` method. You 
 can set the widget shadow size with the `setShadowSize()` method. If 
 you want to get the geometry values of a widget, including its shadow, 
 you can use the method `getGeometryWithShadow()` from the FWidget 
