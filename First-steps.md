@@ -2,6 +2,29 @@
 First steps with the FINAL CUT widget toolkit 
 =============================================
 
+Table of Contents
+-----------------
+
+<!-- TOC -->
+- [How to use the library](#how-to-use-the-library)
+- [Memory Management](#memory-management)
+- [Event Processing](#event-processing)
+  - [Event handler reimplementation](#event-handler-reimplementation)
+- [Signals and Callbacks](#signals-and-callbacks)
+  - [Default signals](#the-final-cut-widgets-emit-the-following-default-signals)
+- [Callback function](#example-of-a-callback-function)
+- [Callback lambda expression](#example-of-an-lambda-expression-callback)
+- [Callback method](#example-of-a-callback-function)
+- [Custom signals](#send-custom-signals)
+- [Widget layout](#widget-layout)
+  - [Coordinates](#coordinates)
+  - [Lengths](#lengths)
+  - [Areas](#areas)
+  - [Dynamic layout](#dynamic-layout)
+- [Scroll view](#scroll-view)
+<!-- /TOC -->
+
+
 How to use the library
 ----------------------
 
@@ -27,6 +50,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_dialog.cpp.png" alt="dialog.cpp">
+  <figcaption>Figure 1.  A blank dialog</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the dialog with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -168,6 +197,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_memory.cpp.png" alt="memory.cpp">
+  <figcaption>Figure 2.  FObject manages its child objects</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -296,6 +331,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_timer.cpp.png" alt="timer.cpp">
+  <figcaption>Figure 3.  FObject::onTimer event handler</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -454,6 +495,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp">
+  <figcaption>Figure 4.  Button with a callback function</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the dialog with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -512,6 +559,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp">
+  <figcaption>Figure 5.  Button with lambda expression callback.</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the dialog with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -564,6 +617,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp">
+  <figcaption>Figure 6.  Button with a callback method</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -596,7 +655,7 @@ class dialogWidget : public FDialog
     {
       setGeometry (FPoint(25, 5), FSize(22, 7));
       setText ("Emit signal");
-      FSize size(5, 1);
+      const FSize size(5, 1);
       label.setGeometry (FPoint(8, 1), size);
       label.setAlignment (fc::alignRight);
       label.setForegroundColor (fc::Black);
@@ -702,6 +761,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp">
+  <figcaption>Figure 7.  Callbacks with custom signals</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -739,7 +804,7 @@ If you want to ignore padding spaces, you must force this with the
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates">
-  <figcaption>Figure 1.  Widget coordinates</figcaption>
+  <figcaption>Figure 8.  Widget coordinates</figcaption>
 </figure>
 <br /><br />
 
@@ -789,9 +854,10 @@ methods.
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths">
-  <figcaption>Figure 2.  Width and height of a widget</figcaption>
+  <figcaption>Figure 9.  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
+
 
 ```cpp
 std::size_t    getWidth() const;
@@ -841,7 +907,7 @@ absolute geometry values as a `FRect` object, you can call the method
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry">
-  <figcaption>Figure 3.  Geometry of widgets</figcaption>
+  <figcaption>Figure 10.  Geometry of widgets</figcaption>
 </figure>
 <br /><br />
 
@@ -922,11 +988,11 @@ class dialogWidget : public FDialog
 
     void adjustWidgets()
     {
-      auto bx = int(getWidth() - button.getWidth() - 3);
-      auto by = int(getHeight() - 4);
+      const auto bx = int(getWidth() - button.getWidth() - 3);
+      const auto by = int(getHeight() - 4);
       button.setPos (FPoint(bx, by), false);
       input.setWidth (getWidth() - 4);
-      auto ly = int(getHeight() / 2) - 1;
+      const auto ly = int(getHeight() / 2) - 1;
       input.setY (ly, false);
     }
 
@@ -972,6 +1038,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp">
+  <figcaption>Figure 11.  Dynamic layout</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
@@ -1094,6 +1166,12 @@ int main (int argc, char* argv[])
   return app.exec();
 }
 ```
+<figure class="image">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp">
+  <figcaption>Figure 12.  Dialog with a scrolling viewport</figcaption>
+</figure>
+<br /><br />
+
 *(Note: You can close the window with the mouse, 
 <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
 
