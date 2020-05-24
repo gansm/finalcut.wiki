@@ -10,7 +10,7 @@
     * [Callback function](https://github.com/gansm/finalcut/wiki/First-steps#example-of-a-callback-function)
     * [Callback lambda expression](https://github.com/gansm/finalcut/wiki/First-steps#example-of-an-lambda-expression-callback)
     * [Callback method](https://github.com/gansm/finalcut/wiki/First-steps#example-of-a-callback-method)
-  * [Custom signals](https://github.com/gansm/finalcut/wiki/First-steps#send-custom-signals)
+    * [Custom signals](https://github.com/gansm/finalcut/wiki/First-steps#send-custom-signals)
   * [Widget layout](https://github.com/gansm/finalcut/wiki/First-steps#widget-layout)
     * [Coordinates](https://github.com/gansm/finalcut/wiki/First-steps#coordinates)
     * [Lengths](https://github.com/gansm/finalcut/wiki/First-steps#lengths)
