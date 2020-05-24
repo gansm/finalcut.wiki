@@ -579,7 +579,7 @@ class dialogWidget : public FDialog
 {
   public:
     explicit dialogWidget (FWidget* parent = nullptr)
-      : FDialog(parent)
+      : FDialog{parent}
     {
       setText ("Callback method");
       setGeometry (FPoint{25, 5}, FSize{25, 7});
