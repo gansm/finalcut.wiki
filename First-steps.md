@@ -89,8 +89,8 @@ dialog.setText ("A dialog");
 The title bar of the dialog box gets the text "A dialog".
 
 ```cpp
-finalcut::FPoint position(25, 5);
-finalcut::FSize size(30, 10);
+finalcut::FPoint position{25, 5};
+finalcut::FSize size{30, 10};
 dialog.setGeometry (position, size);
 ```
 The dialog window gets a width of 30 and a height of 10 characters.
