@@ -1099,11 +1099,11 @@ class dialogWidget : public FDialog
       scrollview.setGeometry(FPoint{1, 1}, FSize{22, 11});
       scrollview.setScrollSize(FSize{60, 27});
       const auto& wc = getColorTheme();
-      setColor (wc.label_inactive_fg, wc.dialog_bg);
+      setColor (wc->label_inactive_fg, wc->dialog_bg);
       scrollview.clearArea();
-      FColorPair red (fc::LightRed, wc.dialog_bg);
-      FColorPair black (fc::Black, wc.dialog_bg);
-      FColorPair cyan (fc::Cyan, wc.dialog_bg);
+      FColorPair red (fc::LightRed, wc->dialog_bg);
+      FColorPair black (fc::Black, wc->dialog_bg);
+      FColorPair cyan (fc::Cyan, wc->dialog_bg);
 
       static std::vector<direction> d
       {
