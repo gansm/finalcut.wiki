@@ -232,7 +232,7 @@ For example, the method `FEvent::type()` returns the type
 `fc::MouseDown_Event` when you press down a mouse button. 
 
 Some event types have data that cannot store in an `FEvent` object. 
-For example, a click event of the mouse must store which button it 
+For example, a click event of the mouse must store which button is 
 triggered where the mouse pointer was at that time. In classes derived 
 from `FEvent`, such as `FMouseEvent()`, we store this data.
 
