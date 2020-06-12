@@ -216,8 +216,8 @@ the active `FObject`. It is also possible to use `FApplication::sendEvent()`
 or `FApplication::queueEvent()` to send a specific event to an object.
 
 `FObject`-derived objects process incoming events by reimplementing the 
-virtual method `event()`. The `FObject` itself calls only 
-`onTimer()` or `onUserEvent()` and ignores all other events. The 
+virtual method `event()`. The `FObject` itself can only call its own events 
+`onTimer()` and `onUserEvent()` and ignores all other events. The 
 `FObject`-derived class `FWidget` also reimplements the `event()` method 
 to handle further events. `FWidget` calls the `FWidget::onKeyPress` method
 when you press a key, or the `FWidget::onMouseDown` method when you click 
