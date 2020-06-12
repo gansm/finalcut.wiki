@@ -957,7 +957,7 @@ class dialogWidget : public FDialog
       button.setGeometry (FPoint{1, 1}, FSize{12, 1}, false);
       input.setGeometry (FPoint{2, 3}, FSize{12, 1}, false);
       // Set dialog geometry and calling adjustSize()
-      setGeometry (FPoint{25, 5}), FSize{40, 12});
+      setGeometry (FPoint{25, 5}, FSize{40, 12});
       setMinimumSize (FSize{25, 9});
     }
 
