@@ -239,8 +239,8 @@ from `FEvent`, such as `FMouseEvent()`, we store this data.
 Widgets get their events from the `event()` method inherited from FObject. 
 The implementation of `event()` in `FWidget` forwards the most common event 
 types to specific event handlers such as `FMouseEvent()`, `FKeyEvent()` or 
-`FResizeEvent()`. There are many other event types. It is also possible to 
-create own event types and send them to other objects.
+`FResizeEvent()`. There are many other event types. You can create own event 
+types and send them to other objects and widgets.
 
 
 **The FINAL CUT event types:**
