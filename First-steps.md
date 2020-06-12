@@ -208,12 +208,12 @@ Event Processing
 ----------------
 
 Calling `FApplication::exec()` starts the FINAL CUT main event loop. 
-While the event loop is running, the system constantly checks whether 
+While the event loop is running, the system checks all the time whether 
 an event has occurred and sends it to the application's currently focused 
-object. The events of the terminal such as keystrokes, mouse actions or 
-resizing the terminal are translated into `FEvent` objects and sent it to 
+object. The events of the terminal, such as keystrokes, mouse actions, or 
+terminal size changing, are translated into `FEvent` objects, and sent them to 
 the active `FObject`. It is also possible to use `FApplication::sendEvent()` 
-or `FApplication::queueEvent()` to send your own events to an object.
+or `FApplication::queueEvent()` to send a specific event to an object.
 
 `FObject`-derived objects process incoming events by reimplementing the 
 virtual method `event()`. The `FObject` itself calls only 
