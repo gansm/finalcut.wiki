@@ -275,6 +275,8 @@ enum events
 ```
 
 
+**Example of use for FTimerEvent**
+
 **File:** *timer.cpp*
 ```cpp
 #include <final/final.h>
