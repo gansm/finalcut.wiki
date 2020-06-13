@@ -277,6 +277,10 @@ enum events
 
 **Example of use for FTimerEvent**
 
+The following example starts a periodic timer that triggers an `FTimerEvent()` 
+every 100 ms. The virtual method `onTimer()` is then called each time in the 
+same dialog object.
+
 **File:** *timer.cpp*
 ```cpp
 #include <final/final.h>
@@ -337,6 +341,120 @@ After entering the source code in *timer.cpp* you can compile
 the above program with gcc:
 ```cpp
 g++ -O2 -lfinal -std=c++11 timer.cpp -o timer
+```
+
+
+**Using a user event**
+
+You can use the `FUserEvent()` to create a individual event and send it to a 
+specific object. If you want to create more than one user event, you can 
+specify an identification number (0 in the example below) to identify the 
+different events. This number can get later with `getUserId()`.
+
+User events should be generated in the main event loop. For this purpose, 
+the class `FApplication` provides the virtual method 
+`processExternalUserEvent()`. This method can be overwritten in a derived 
+class and filled with user code.
+
+The following example reads the average system load and creates a user event 
+when a value changes. This event sends the current values to an `FLabel` 
+widget and displays them in the terminal.
+
+
+**File:** *user-event.cpp*
+```cpp
+#include <stdlib.h>
+#include <final/final.h>
+#define _BSD_SOURCE 1
+#define _DEFAULT_SOURCE 1
+
+using LoadAvg = double[3];
+using namespace finalcut;
+
+class extendedApplication : public FApplication
+{
+  public:
+    extendedApplication (const int& argc, char* argv[])
+      : FApplication(argc, argv)
+    { }
+
+  private:
+    void processExternalUserEvent() override
+    {
+      if ( getMainWidget() )
+      {
+        if ( getloadavg(load_avg, 3) < 0 )
+          FApplication::getLog()->error("Can't get load average values");
+
+        if ( last_avg[0] != load_avg[0]
+          || last_avg[1] != load_avg[1]
+          || last_avg[2] != load_avg[2] )
+        {
+          FUserEvent user_event(fc::User_Event, 0);
+          user_event.setData (FDataPtr(&load_avg));
+          FApplication::sendEvent (getMainWidget(), &user_event);
+        }
+
+        for (std::size_t i = 0; i < 3; i++)
+          last_avg[i] = load_avg[i];
+      }
+    }
+
+    // Data member
+    LoadAvg load_avg{}, last_avg{};
+};
+
+
+class dialogWidget final : public FDialog
+{
+  public:
+    explicit dialogWidget (FWidget* parent = nullptr)
+      : FDialog{"User event", parent}
+    {
+      FDialog::setGeometry (FPoint{25, 5}, FSize{40, 6});
+      loadavg_label.setGeometry (FPoint{2, 2}, FSize{36, 1});
+    }
+
+  private:
+    void onUserEvent (FUserEvent* ev) override
+    {
+      FDataPtr dataPtr = ev->getData();
+      auto& lavg = *(reinterpret_cast<LoadAvg*>(dataPtr));
+      std::setlocale(LC_NUMERIC, "C");
+      loadavg_label.clear();
+      loadavg_label << "Load average: " << lavg[0] << ", "
+                                        << lavg[1] << ", "
+                                        << lavg[2] << " ";
+      loadavg_label.redraw();
+    }
+
+    FLabel loadavg_label{this};
+};
+
+
+int main (int argc, char* argv[])
+{
+  extendedApplication app(argc, argv);
+  dialogWidget dialog(&app);
+  FWidget::setMainWidget(&dialog);
+  dialog.show();
+  return app.exec();
+}
+```
+<figure class="image">
+  <img src="first-steps_user-event.cpp.png" alt="user-event.cpp">
+  <figcaption>Figure 5.  User event generation</figcaption>
+</figure>
+<br /><br />
+
+*(Note: You can close the window with the mouse, 
+<kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>)*
+
+
+After entering the source code in *user-event.cpp* you can compile
+the above program with gcc:
+```cpp
+g++ -O2 -lfinal -std=c++11 user-event.cpp -o user-event
 ```
 
 
@@ -489,7 +607,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp"><br />
-  <figcaption>Figure 5.  Button with a callback function</figcaption>
+  <figcaption>Figure 6.  Button with a callback function</figcaption>
 </figure>
 <br /><br />
 
@@ -553,7 +671,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp"><br />
-  <figcaption>Figure 6.  Button with lambda expression callback.</figcaption>
+  <figcaption>Figure 7.  Button with lambda expression callback.</figcaption>
 </figure>
 <br /><br />
 
@@ -611,7 +729,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp"><br />
-  <figcaption>Figure 7.  Button with a callback method</figcaption>
+  <figcaption>Figure 8.  Button with a callback method</figcaption>
 </figure>
 <br /><br />
 
@@ -755,7 +873,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp"><br />
-  <figcaption>Figure 8.  Callbacks with custom signals</figcaption>
+  <figcaption>Figure 9.  Callbacks with custom signals</figcaption>
 </figure>
 <br /><br />
 
@@ -796,7 +914,7 @@ If you want to ignore padding spaces, you must force this with the
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates"><br />
-  <figcaption>Figure 9.  Widget coordinates</figcaption>
+  <figcaption>Figure 10.  Widget coordinates</figcaption>
 </figure>
 <br /><br />
 
@@ -846,7 +964,7 @@ methods.
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths"><br />
-  <figcaption>Figure 10.  Width and height of a widget</figcaption>
+  <figcaption>Figure 11.  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
 
@@ -899,7 +1017,7 @@ absolute geometry values as a `FRect` object, you can call the method
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry"><br />
-  <figcaption>Figure 11.  Geometry of widgets</figcaption>
+  <figcaption>Figure 12.  Geometry of widgets</figcaption>
 </figure>
 <br /><br />
 
@@ -1033,7 +1151,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp"><br />
-  <figcaption>Figure 12.  Dynamic layout</figcaption>
+  <figcaption>Figure 13.  Dynamic layout</figcaption>
 </figure>
 <br /><br />
 
@@ -1163,7 +1281,7 @@ int main (int argc, char* argv[])
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp"><br />
-  <figcaption>Figure 13.  Dialog with a scrolling viewport</figcaption>
+  <figcaption>Figure 14.  Dialog with a scrolling viewport</figcaption>
 </figure>
 <br /><br />
 
