@@ -243,7 +243,7 @@ types to specific event handlers such as `FMouseEvent()`, `FKeyEvent()` or
 types and send them to other objects and widgets.
 
 
-#### Available event types ####
+### Available event types ###
 ```cpp
 enum events
 {
@@ -275,7 +275,7 @@ enum events
 ```
 
 
-#### Using a timer event ####
+### Using a timer event ###
 
 The following example starts a periodic timer that triggers an `FTimerEvent()` 
 every 100 ms. The virtual method `onTimer()` is then called each time in the 
@@ -344,7 +344,7 @@ g++ -O2 -lfinal -std=c++11 timer.cpp -o timer
 ```
 
 
-#### Using a user event ####
+### Using a user event ###
 
 You can use the `FUserEvent()` to create a individual event and send it to a 
 specific object. If you want to create more than one user event, you can 
