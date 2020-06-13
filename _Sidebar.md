@@ -20,3 +20,4 @@
     * [Areas](https://github.com/gansm/finalcut/wiki/First-steps#areas)
     * [Dynamic layout](https://github.com/gansm/finalcut/wiki/First-steps#dynamic-layout)
   * [Scroll view](https://github.com/gansm/finalcut/wiki/First-steps#scroll-view)
+* [Mouse control](https://github.com/gansm/finalcut/wiki/Title-bar-actions-on-mouse-clicks#title-bar-actions-on-mouse-clicks)
