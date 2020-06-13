@@ -275,7 +275,7 @@ enum events
 ```
 
 
-**Example of use for FTimerEvent**
+**Using a timer event**
 
 The following example starts a periodic timer that triggers an `FTimerEvent()` 
 every 100 ms. The virtual method `onTimer()` is then called each time in the 
