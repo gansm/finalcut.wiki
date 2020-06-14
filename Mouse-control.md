@@ -4,16 +4,16 @@ Title bar actions on mouse clicks
 The FINAL CUT title bar of dialog windows has different behaviors on mouse clicks.
 
 
-Click on the title bar
-----------------------
+Clicking on the title bar
+-------------------------
 
-* A left-click activates and raise the window. After that you can drag the window with the mouse
+* A left-click activates and raises the window. After that, you can drag the window with the mouse
 * A middle-click activates and lower the window
 * A right-click activates the window and keeps its current position in the window stack
 * A double-click maximizes or restores the window size for a resizable dialog
 
 
-Click on the title bar buttons
+Clicking the title bar buttons
 ------------------------------
 
 * Single-clicking on the title bar menu button opens the title bar menu
