@@ -20,5 +20,5 @@
     * [Areas](https://github.com/gansm/finalcut/wiki/First-steps#areas)
     * [Dynamic layout](https://github.com/gansm/finalcut/wiki/First-steps#dynamic-layout)
   * [Scroll view](https://github.com/gansm/finalcut/wiki/First-steps#scroll-view)
-* [User Themes](https://github.com/gansm/finalcut/wiki/User-Themes#user-themes)
+* [User Theme](https://github.com/gansm/finalcut/wiki/User-Themes#user-themes)
 * [Mouse control](https://github.com/gansm/finalcut/wiki/Mouse-control#title-bar-actions-on-mouse-clicks)
