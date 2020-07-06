@@ -244,7 +244,7 @@ use the method `setVGAdefaultPalette()`. You can use it to reset the color
 palette of terminals that cannot reset to default values with escape 
 sequences.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-vga-palette.svg" alt="VGA palette">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-vga-palette.svg" alt="VGA palette"><br />
   <figcaption>Figure 1.  VGA palette</figcaption>
 </figure>
 <br /><br />
@@ -253,7 +253,7 @@ The FINAL CUT eight-color palette `default8ColorPalette` is optimized for
 the eight-color widget theme `default8ColorTheme`. It is for terminals 
 that cannot display more than eight colors.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc8-palette.svg" alt="FINAL CUT 8-color palette">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc8-palette.svg" alt="FINAL CUT 8-color palette"><br />
   <figcaption>Figure 2.  FINAL CUT 8-color palette</figcaption>
 </figure>
 <br /><br />
@@ -261,7 +261,7 @@ that cannot display more than eight colors.
 The FINAL CUT palette `default16ColorPalette` is the default 16-color 
 palette. It is optimized for the widget color theme `default16ColorTheme`.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc16-palette.svg" alt="FINAL CUT 16-color palette">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc16-palette.svg" alt="FINAL CUT 16-color palette"><br />
   <figcaption>Figure 3.  FINAL CUT 16-color palette</figcaption>
 </figure>
 <br /><br />
@@ -270,7 +270,7 @@ The second 16-color palette in FINAL CUT is for the dark theme. It was
 adjusted for the widget color themes `default8ColorDarkTheme` and 
 `default16ColorDarkTheme`.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc16-dark-palette.svg" alt="FINAL CUT 16-color dark palette">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-fc16-dark-palette.svg" alt="FINAL CUT 16-color dark palette"><br />
   <figcaption>Figure 4.  FINAL CUT 16-color dark palette</figcaption>
 </figure>
 <br /><br />
@@ -279,7 +279,7 @@ In the following example, we want to create the palette them
 `BeeColorPalette`. For this purpose, we generate an include file again, 
 in which we implement the new palette class.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-bee-palette.svg" alt="Bee palette">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme-bee-palette.svg" alt="Bee palette"><br />
   <figcaption>Figure 6.  Bee palette</figcaption>
 </figure>
 <br /><br />
@@ -341,7 +341,7 @@ If you include the two include files above in your application, you can use
 the widget color theme and the color palette theme. In the main function of 
 your application, the object instances of both classes are created and set.
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme.png" alt="User theme example">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/user-theme.png" alt="User theme example"><br />
   <figcaption>Figure 7.  User theme example</figcaption>
 </figure>
 <br /><br />
