@@ -442,7 +442,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_user-event.cpp.png" alt="user-event.cpp">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_user-event.cpp.png" alt="user-event.cpp"><br />
   <figcaption>Figure 5.  User event generation</figcaption>
 </figure>
 <br /><br />
