@@ -391,7 +391,7 @@ class extendedApplication : public FApplication
           || last_avg[2] != load_avg[2] )
         {
           FUserEvent user_event(fc::User_Event, 0);
-          user_event.setData (FDataPtr(&load_avg));
+          user_event.setData (load_avg);
           FApplication::sendEvent (getMainWidget(), &user_event);
         }
 
@@ -418,8 +418,7 @@ class dialogWidget final : public FDialog
   private:
     void onUserEvent (FUserEvent* ev) override
     {
-      FDataPtr dataPtr = ev->getData();
-      auto& lavg = *(reinterpret_cast<LoadAvg*>(dataPtr));
+      const auto& lavg = ev->getData<LoadAvg>();
       std::setlocale(LC_NUMERIC, "C");
       loadavg_label.clear();
       loadavg_label << "Load average: " << lavg[0] << ", "
