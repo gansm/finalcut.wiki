@@ -1,6 +1,8 @@
 * [FAQ](https://github.com/gansm/finalcut/wiki/Frequently-Asked-Questions#frequently-asked-questions)
 * [First steps](https://github.com/gansm/finalcut/wiki/First-steps#first-steps-with-the-final-cut-widget-toolkit)
   * [Basic functions](https://github.com/gansm/finalcut/wiki/First-steps#basic-functions)
+  * [Widgets](https://github.com/gansm/finalcut/wiki/First-steps#widgets)
+  * [Widget tree](https://github.com/gansm/finalcut/wiki/First-steps#widget-tree)
   * [How to use the library](https://github.com/gansm/finalcut/wiki/First-steps#how-to-use-the-library)
   * [Memory Management](https://github.com/gansm/finalcut/wiki/First-steps#memory-management)
   * [Event Processing](https://github.com/gansm/finalcut/wiki/First-steps#event-processing)
