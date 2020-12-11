@@ -10,7 +10,7 @@ FINAL CUT is a library for creating text-based terminal applications. It runs on
 FINAL CUT is a [widget toolkit](http://en.wikipedia.org/wiki/Widget_toolkit). A user interface usually consists of several [widgets](https://en.wikipedia.org/wiki/Software_widget). FINAL CUT draws widgets on virtual windows and then mapped them on a virtual terminal. It uses the terminal capabilities from the [Termcap library](https://en.wikipedia.org/wiki/Termcap) to display the character matrix of the virtual terminal on the screen or a terminal emulator. It uses various optimization methods to improve the drawing speed.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/final-cut-application-structure.svg" alt="application structure"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-application-structure.svg" alt="application structure"><br />
   <figcaption>Figure 1.  Structure of a FINAL CUT application</figcaption>
 </figure>
 <br /><br />
@@ -48,7 +48,7 @@ unique and can not have a parent widget. The class `FApplication` manages
 all settings and assigns keyboard and mouse input to the different widgets.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/final-cut-widget-tree.svg" alt="widget tree"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-widget-tree.svg" alt="widget tree"><br />
   <figcaption>Figure 2.  Widget tree of a FINAL CUT application</figcaption>
 </figure>
 <br /><br />
@@ -85,7 +85,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_dialog.cpp.png" alt="dialog.cpp" style="display: block;"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_dialog.cpp.png" alt="dialog.cpp" style="display: block;"><br />
   <figcaption>Figure 3.  A blank dialog</figcaption>
 </figure>
 <br /><br />
@@ -232,7 +232,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_memory.cpp.png" alt="memory.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_memory.cpp.png" alt="memory.cpp"><br />
   <figcaption>Figure 4.  FObject manages its child objects</figcaption>
 </figure>
 <br /><br />
@@ -372,7 +372,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_timer.cpp.png" alt="timer.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_timer.cpp.png" alt="timer.cpp"><br />
   <figcaption>Figure 5.  FObject::onTimer event handler</figcaption>
 </figure>
 <br /><br />
@@ -485,7 +485,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_user-event.cpp.png" alt="user-event.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_user-event.cpp.png" alt="user-event.cpp"><br />
   <figcaption>Figure 6.  User event generation</figcaption>
 </figure>
 <br /><br />
@@ -756,7 +756,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp"><br />
   <figcaption>Figure 7.  Button with a callback function</figcaption>
 </figure>
 <br /><br />
@@ -819,7 +819,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp"><br />
   <figcaption>Figure 8.  Button with lambda expression callback.</figcaption>
 </figure>
 <br /><br />
@@ -878,7 +878,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp"><br />
   <figcaption>Figure 9.  Button with a callback method</figcaption>
 </figure>
 <br /><br />
@@ -999,7 +999,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp"><br />
   <figcaption>Figure 10.  Callbacks with custom signals</figcaption>
 </figure>
 <br /><br />
@@ -1040,7 +1040,7 @@ If you want to ignore padding spaces, you must force this with the
 `ignorePadding()` method.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-coordinates.svg" alt="widget-coordinates"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-coordinates.svg" alt="widget-coordinates"><br />
   <figcaption>Figure 11.  Widget coordinates</figcaption>
 </figure>
 <br /><br />
@@ -1090,7 +1090,7 @@ methods.
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height = top padding + client height + bottom padding
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-lengths.svg" alt="widget-lengths"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-lengths.svg" alt="widget-lengths"><br />
   <figcaption>Figure 12.  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
@@ -1143,7 +1143,7 @@ absolute geometry values as a `FRect` object, you can call the method
 `getTermGeometryWithShadow()`.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/widget-geometry.svg" alt="widget-geometry"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-geometry.svg" alt="widget-geometry"><br />
   <figcaption>Figure 13.  Geometry of widgets</figcaption>
 </figure>
 <br /><br />
@@ -1270,7 +1270,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp"><br />
   <figcaption>Figure 14.  Dynamic layout</figcaption>
 </figure>
 <br /><br />
@@ -1398,7 +1398,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/master/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp"><br />
   <figcaption>Figure 15.  Dialog with a scrolling viewport</figcaption>
 </figure>
 <br /><br />
