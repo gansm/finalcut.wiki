@@ -917,8 +917,8 @@ class dialogWidget : public FDialog
       setText ("Emit signal");
       const FSize size{5, 1};
       label.setGeometry (FPoint{8, 1}, size);
-      label.setAlignment (fc::alignRight);
-      label.setForegroundColor (fc::Black);
+      label.setAlignment (Align::Right);
+      label.setForegroundColor (FColor::Black);
       plus.setGeometry (FPoint{3, 3}, size);
       minus.setGeometry (FPoint{3, 3} + FPoint{10, 0}, size);
       plus.setNoUnderline();
@@ -963,17 +963,17 @@ class dialogWidget : public FDialog
 
     void cb_set_blue()
     {
-      label.setForegroundColor (fc::Blue);
+      label.setForegroundColor (FColor::Blue);
     }
 
     void cb_set_black()
     {
-      label.setForegroundColor (fc::Black);
+      label.setForegroundColor (FColor::Black);
     }
 
     void cb_set_red()
     {
-      label.setForegroundColor (fc::Red);
+      label.setForegroundColor (FColor::Red);
     }
 
     void setTemperature()
