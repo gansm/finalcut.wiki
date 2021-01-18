@@ -1250,9 +1250,9 @@ class dialogWidget : public FDialog
       FDialog::draw();
 
       print() << FPoint{3, 3}
-              << FColorPair{fc::Black, fc::White}
+              << FColorPair{FColor::Black, FColor::White}
               << "Text on "
-              << FColorPair{fc::Blue, fc::Yellow}
+              << FColorPair{FColor::Blue, FColor::Yellow}
               << "top";
     }
 
