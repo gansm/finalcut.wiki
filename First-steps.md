@@ -340,7 +340,7 @@ class dialogWidget : public FDialog
       setText ("Dialog");
       setGeometry (FPoint{25, 5}, FSize{23, 4});
       label.setGeometry (FPoint{1, 1}, FSize{10, 1});
-      label.setAlignment (fc::alignRight);
+      label.setAlignment (Align::Right);
       value.setGeometry (FPoint{11, 1}, FSize{10, 1});
       id = addTimer(100);
     }
