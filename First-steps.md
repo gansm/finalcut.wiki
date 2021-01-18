@@ -434,7 +434,7 @@ class extendedApplication : public FApplication
           || last_avg[1] != load_avg[1]
           || last_avg[2] != load_avg[2] )
         {
-          FUserEvent user_event(fc::User_Event, 0);
+          FUserEvent user_event(Event::User, 0);
           user_event.setData (load_avg);
           FApplication::sendEvent (getMainWidget(), &user_event);
         }
