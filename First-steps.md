@@ -1296,15 +1296,15 @@ requires it. You can controll this behavior by the two methods
 `setHorizontalScrollBarMode()` and `setVerticalScrollBarMode()`.
 
 ```cpp
-setHorizontalScrollBarMode (fc::scrollBarMode);
-setVerticalScrollBarMode (fc::scrollBarMode);
+setHorizontalScrollBarMode (finalcut::ScrollBarMode);
+setVerticalScrollBarMode (finalcut::ScrollBarMode);
 ```
 
 You pass the scroll bar visibility mode as a value of the enum type 
-`fc::scrollBarMode`.
+`finalcut::ScrollBarMode`.
 
 ```cpp
-enum scrollBarMode
+enum class ScrollBarMode
 {
   Auto   = 0,  // Shows a scroll bar when area is larger than viewport
   Hidden = 1,  // Never shows a scroll bar
@@ -1342,9 +1342,9 @@ class dialogWidget : public FDialog
       const auto& wc = getColorTheme();
       setColor (wc->label_inactive_fg, wc->dialog_bg);
       scrollview.clearArea();
-      FColorPair red (fc::LightRed, wc->dialog_bg);
-      FColorPair black (fc::Black, wc->dialog_bg);
-      FColorPair cyan (fc::Cyan, wc->dialog_bg);
+      FColorPair red (FColor::LightRed, wc->dialog_bg);
+      FColorPair black (FColor::Black, wc->dialog_bg);
+      FColorPair cyan (FColor::Cyan, wc->dialog_bg);
 
       static std::vector<direction> d
       {
