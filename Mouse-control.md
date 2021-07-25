@@ -18,6 +18,7 @@ Clicking the title bar buttons
 
 * Single-clicking on the title bar menu button opens the title bar menu.
 * Double-clicking on the title bar menu button closes the dialog.
+* Single-clicking on the minimize button minimizes the window.
 * Single-clicking on the zoom button maximizes the window size.
 * Single-clicking on the unzoom button restores the window size.
 
