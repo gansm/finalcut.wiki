@@ -234,7 +234,7 @@ class myColorPalette final : public finalcut::FColorPalette
 ```
 To set the colors of a palette theme, you should use the method 
 `FOutput::setColorPaletteTheme()`. This method creates a new instance and 
-saves it in the `FTerm` object.
+saves it in the `FOutput` object.
 
 ```cpp
 finalcut::FVTerm::getFOutput()->setColorPaletteTheme<myColorPalette>();
