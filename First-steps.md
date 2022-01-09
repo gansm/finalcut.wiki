@@ -5,15 +5,27 @@ First steps with the FINAL CUT widget toolkit
 Basic functions
 ---------------
 
-FINAL CUT is a library for creating text-based terminal applications. It runs on several Unix-like platforms. The release of FINAL CUT is licensed under the terms of the GNU Lesser General Public License v3.0 ([GNU LGPL v3](https://www.gnu.org/licenses/lgpl-3.0-standalone.html)), which allows flexible licensing of applications. FINAL CUT was written in the programming language [C++](https://en.wikipedia.org/wiki/C%2B%2B). The object-oriented design allows the creation of fast and lean programs.
+FINAL CUT is a library for creating text-based terminal applications.
+It runs on several Unix-like platforms. The release of FINAL CUT is
+licensed under the terms of the GNU Lesser General Public License v3.0
+([GNU LGPL v3](https://www.gnu.org/licenses/lgpl-3.0-standalone.html)),
+which allows flexible licensing of applications. FINAL CUT was written
+in the programming language [C++](https://en.wikipedia.org/wiki/C%2B%2B).
+The object-oriented design allows the creation of fast and lean programs.
 
-FINAL CUT is a [widget toolkit](http://en.wikipedia.org/wiki/Widget_toolkit). A user interface usually consists of several [widgets](https://en.wikipedia.org/wiki/Software_widget). FINAL CUT draws widgets on virtual windows and then mapped them on a virtual terminal. It uses the terminal capabilities from the [Termcap library](https://en.wikipedia.org/wiki/Termcap) to display the character matrix of the virtual terminal on the screen or a terminal emulator. It uses various optimization methods to improve the drawing speed.
+FINAL CUT is a [widget toolkit](http://en.wikipedia.org/wiki/Widget_toolkit).
+A user interface usually consists of several
+[widgets](https://en.wikipedia.org/wiki/Software_widget). FINAL CUT
+draws widgets on virtual windows and then mapped them on a virtual
+terminal. It uses the terminal capabilities from the
+[Termcap library](https://en.wikipedia.org/wiki/Termcap) to display
+the character matrix of the virtual terminal on the screen or a terminal
+emulator. It uses various optimization methods to improve the drawing speed.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-application-structure.svg" alt="application structure"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-application-structure.svg" alt="application structure">
   <figcaption>Figure 1.  Structure of a FINAL CUT application</figcaption>
 </figure>
-<br /><br />
 
 
 Widgets
@@ -48,7 +60,7 @@ unique and can not have a parent widget. The class `FApplication` manages
 all settings and assigns keyboard and mouse input to the different widgets.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-widget-tree.svg" alt="widget tree"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-widget-tree.svg" alt="widget tree">
   <figcaption>Figure 2.  Widget tree of a FINAL CUT application</figcaption>
 </figure>
 <br /><br />
@@ -62,7 +74,7 @@ also be another window.
 How to use the library
 ----------------------
 
-At the beginning of this introduction to the Final Cut
+At the beginning of this introduction to the FINAL CUT
 we will start with a small example.
 
 The following example creates an empty 30&times;10 character dialog.
@@ -85,7 +97,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_dialog.cpp.png" alt="dialog.cpp" style="display: block;"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_dialog.cpp.png" alt="dialog.cpp">
   <figcaption>Figure 3.  A blank dialog</figcaption>
 </figure>
 <br /><br />
@@ -232,7 +244,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_memory.cpp.png" alt="memory.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_memory.cpp.png" alt="memory.cpp">
   <figcaption>Figure 4.  FObject manages its child objects</figcaption>
 </figure>
 <br /><br />
@@ -377,7 +389,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_timer.cpp.png" alt="timer.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_timer.cpp.png" alt="timer.cpp">
   <figcaption>Figure 5.  FObject::onTimer event handler</figcaption>
 </figure>
 <br /><br />
@@ -389,7 +401,7 @@ int main (int argc, char* argv[])
 After entering the source code in *timer.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ timer.cpp -o timer -O2 -lfinal -std=c++11
+g++ timer.cpp -o timer -O2 -lfinal -std=c++14
 ```
 
 
@@ -494,7 +506,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_user-event.cpp.png" alt="user-event.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_user-event.cpp.png" alt="user-event.cpp">
   <figcaption>Figure 6.  User event generation</figcaption>
 </figure>
 <br /><br />
@@ -506,7 +518,7 @@ int main (int argc, char* argv[])
 After entering the source code in *user-event.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ user-event.cpp -o user-event -O2 -lfinal -std=c++11
+g++ user-event.cpp -o user-event -O2 -lfinal -std=c++14
 ```
 
 
@@ -542,9 +554,9 @@ to other widget objects.
 1. For calling functions or static methods via a pointer:
 
 ```cpp
-template<typename Function
-       , typename FunctionPointer<Function>::type = nullptr
-       , typename... Args>
+template< typename Function
+        , typename FunctionPointer<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Function&&     cb_function
                           , Args&&...      args)
@@ -554,9 +566,9 @@ void FWidget::addCallback ( const FString& cb_signal
 2. For calling functions or static methods via a reference:
 
 ```cpp
-template<typename Function
-       , typename FunctionReference<Function>::type = nullptr
-       , typename... Args>
+template< typename Function
+        , typename FunctionReference<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Function&      cb_function
                           , Args&&...      args)
@@ -566,11 +578,11 @@ void FWidget::addCallback ( const FString& cb_signal
 3. For calling a member method of a specific instance:
 
 ```cpp
-template<typename Object
-       , typename Function
-       , typename ObjectPointer<Object>::type = nullptr
-       , typename MemberFunctionPointer<Function>::type = nullptr
-       , typename... Args>
+template< typename Object
+        , typename Function
+        , typename ObjectPointer<Object>::type = nullptr
+        , typename MemberFunctionPointer<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Object&&       cb_instance
                           , Function&&     cb_member
@@ -580,9 +592,9 @@ void FWidget::addCallback ( const FString& cb_signal
 
 4. For calling a std::bind call wrapper or a lambda expression:
 ```cpp
-template<typename Function
-       , typename ClassObject<Function>::type = nullptr
-       , typename... Args>
+template< typename Function
+        , typename ClassObject<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Function&&     cb_function
                           , Args&&...      args)
@@ -592,11 +604,11 @@ void FWidget::addCallback ( const FString& cb_signal
 5. For calling a std::bind call wrapper to a specific instance:
 
 ```cpp
-template<typename Object
-       , typename Function
-       , typename ObjectPointer<Object>::type = nullptr
-       , typename ClassObject<Function>::type = nullptr
-       , typename... Args>
+template< typename Object
+        , typename Function
+        , typename ObjectPointer<Object>::type = nullptr
+        , typename ClassObject<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Object&&       cb_instance
                           , Function&&     cb_function
@@ -608,9 +620,9 @@ void FWidget::addCallback ( const FString& cb_signal
 with the keyword auto:
 
 ```cpp
-template<typename Function
-       , typename ClassObject<Function>::type = nullptr
-       , typename... Args>
+template< typename Function
+        , typename ClassObject<Function>::type = nullptr
+        , typename... Args >
 void FWidget::addCallback ( const FString& cb_signal
                           , Function&      cb_function
                           , Args&&...      args)
@@ -624,8 +636,8 @@ remove all existing callbacks from an object.
 1. To delete functions or static methods callbacks via a pointer:
 
 ```cpp
-template<typename FunctionPtr
-       , typename FunctionPointer<FunctionPtr>::type = nullptr>
+template< typename FunctionPtr
+        , typename FunctionPointer<FunctionPtr>::type = nullptr >
 void FWidget::delCallback (FunctionPtr&& cb_func_ptr)
 {...}
 ```
@@ -633,8 +645,8 @@ void FWidget::delCallback (FunctionPtr&& cb_func_ptr)
 2. To delete functions or static methods callbacks via a reference:
 
 ```cpp
-template<typename Function
-       , typename FunctionReference<Function>::type = nullptr>
+template< typename Function
+        , typename FunctionReference<Function>::type = nullptr >
 void FWidget::delCallback (Function& cb_function)
 {...}
 ```
@@ -642,8 +654,8 @@ void FWidget::delCallback (Function& cb_function)
 3. To delete all callbacks from a specific instance:
 
 ```cpp
-template<typename Object
-       , typename ObjectPointer<Object>::type = nullptr>
+template< typename Object
+        , typename ObjectPointer<Object>::type = nullptr >
 void FWidget::delCallback (Object&& cb_instance)
 {...}
 ```
@@ -658,8 +670,8 @@ void delCallback (const FString& cb_signal)
 5. To delete all callbacks of a signal and specific instance:
 
 ```cpp
-template<typename Object
-       , typename ObjectPointer<Object>::type = nullptr>
+template< typename Object
+        , typename ObjectPointer<Object>::type = nullptr >
 void delCallback (const FString& cb_signal, Object&& cb_instance)
 {...}
 ```
@@ -765,7 +777,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-function.cpp.png" alt="callback-function.cpp">
   <figcaption>Figure 7.  Button with a callback function</figcaption>
 </figure>
 <br /><br />
@@ -828,7 +840,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-lambda.cpp.png" alt="callback-lambda.cpp">
   <figcaption>Figure 8.  Button with lambda expression callback.</figcaption>
 </figure>
 <br /><br />
@@ -840,7 +852,7 @@ int main (int argc, char* argv[])
 After entering the source code in *callback-lambda.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ callback-lambda.cpp -o callback-lambda -O2 -lfinal -std=c++11
+g++ callback-lambda.cpp -o callback-lambda -O2 -lfinal -std=c++14
 ```
 &nbsp;
 
@@ -891,7 +903,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_callback-method.cpp.png" alt="callback-method.cpp">
   <figcaption>Figure 9.  Button with a callback method</figcaption>
 </figure>
 <br /><br />
@@ -903,7 +915,7 @@ int main (int argc, char* argv[])
 After entering the source code in *callback-method.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ callback-method.cpp -o callback-method -O2 -lfinal -std=c++11
+g++ callback-method.cpp -o callback-method -O2 -lfinal -std=c++14
 ```
 &nbsp;
 
@@ -1017,7 +1029,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_emit-signal.cpp.png" alt="emit-signal.cpp">
   <figcaption>Figure 10.  Callbacks with custom signals</figcaption>
 </figure>
 <br /><br />
@@ -1029,7 +1041,7 @@ int main (int argc, char* argv[])
 After entering the source code in *emit-signal.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ emit-signal.cpp -o emit-signal -O2 -lfinal -std=c++11
+g++ emit-signal.cpp -o emit-signal -O2 -lfinal -std=c++14
 ```
 
 
@@ -1058,7 +1070,7 @@ If you want to ignore padding spaces, you must force this with the
 `ignorePadding()` method.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-coordinates.svg" alt="widget-coordinates"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-coordinates.svg" alt="widget coordinates">
   <figcaption>Figure 11.  Widget coordinates</figcaption>
 </figure>
 <br /><br />
@@ -1108,7 +1120,7 @@ methods.
 &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;widget height = top padding + client height + bottom padding
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-lengths.svg" alt="widget-lengths"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-lengths.svg" alt="widget lengths">
   <figcaption>Figure 12.  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
@@ -1161,7 +1173,7 @@ absolute geometry values as a `FRect` object, you can call the method
 `getTermGeometryWithShadow()`.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-geometry.svg" alt="widget-geometry"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-geometry.svg" alt="widget geometry">
   <figcaption>Figure 13.  Geometry of widgets</figcaption>
 </figure>
 <br /><br />
@@ -1292,7 +1304,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_size-adjustment.cpp.png" alt="size-adjustment.cpp">
   <figcaption>Figure 14.  Dynamic layout</figcaption>
 </figure>
 <br /><br />
@@ -1304,7 +1316,7 @@ int main (int argc, char* argv[])
 After entering the source code in *size-adjustment.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ size-adjustment.cpp -o size-adjustment -O2 -lfinal -std=c++11
+g++ size-adjustment.cpp -o size-adjustment -O2 -lfinal -std=c++14
 ```
 
 
@@ -1425,7 +1437,7 @@ int main (int argc, char* argv[])
 }
 ```
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/first-steps_scrollview.cpp.png" alt="scrollview.cpp">
   <figcaption>Figure 15.  Dialog with a scrolling viewport</figcaption>
 </figure>
 <br /><br />
@@ -1437,5 +1449,5 @@ int main (int argc, char* argv[])
 After entering the source code in *scrollview.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ scrollview.cpp -o scrollview -O2 -lfinal -std=c++11
+g++ scrollview.cpp -o scrollview -O2 -lfinal -std=c++14
 ```
