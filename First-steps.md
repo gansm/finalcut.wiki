@@ -23,7 +23,7 @@ the character matrix of the virtual terminal on the screen or a terminal
 emulator. It uses various optimization methods to improve the drawing speed.
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-application-structure.svg" alt="application structure">
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/final-cut-application-structure.svg" alt="application structure"><br />
   <figcaption>Figure 1.  Structure of a FINAL CUT application</figcaption>
 </figure>
 
