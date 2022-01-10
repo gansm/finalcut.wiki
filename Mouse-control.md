@@ -11,7 +11,7 @@ The FINAL CUT title bar of dialog windows has different behaviors on mouse click
 Clicking on the title bar
 -------------------------
 
-* A left-click activates and raises the window. After that, you can drag the window with the mouse
+* A left-click activates and raises the window. After that, you can drag the window with the mouse.
 * A middle-click activates and lower the window.
 * A right-click activates the window and keeps its current position in the window stack.
 * A double-click maximizes or restores the window size for a resizable dialog.
