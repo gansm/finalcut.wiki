@@ -322,7 +322,6 @@ class BeeColorPalette final : public finalcut::FColorPalette
       setPalette (finalcut::FColor::LightMagenta, 0xe9, 0xad, 0xff);
       setPalette (finalcut::FColor::Yellow, 0xf8, 0xef, 0xa6);
       setPalette (finalcut::FColor::White, 0xff, 0xff, 0xff);
-
     }
 
     void resetColorPalette() override
@@ -444,5 +443,5 @@ int main (int argc, char* argv[])
 After entering the source code in *theme.cpp* you can compile
 the above program with gcc:
 ```bash
-g++ theme.cpp -o theme -O2 -lfinal -std=c++11
+g++ theme.cpp -o theme -O2 -lfinal -std=c++14
 ```
