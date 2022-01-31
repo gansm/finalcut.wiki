@@ -694,9 +694,6 @@ void delCallback()
   <dt>FCheckMenuItem</dt>
   <dd>"clicked"<br />"toggled"</dd>
 
-  <dt>FDialog</dt>
-  <dd>"dialog-close"<br />"dialog-open"</dd>
-
   <dt>FLineEdit</dt>
   <dd>"activate"<br />"changed"</dd>
 
