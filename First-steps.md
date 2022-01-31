@@ -688,6 +688,9 @@ void delCallback()
 ### The FINAL CUT widgets emit the following default signals ###
 
 <dl>
+  <dt>FApplication</dt>
+  <dd>"last-dialog-closed"</dd>
+
   <dt>FButton</dt>
   <dd>"clicked"</dd>
 
