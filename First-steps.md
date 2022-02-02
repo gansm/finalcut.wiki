@@ -689,7 +689,7 @@ void delCallback()
 
 <dl>
   <dt>FApplication</dt>
-  <dd>"last-dialog-closed"</dd>
+  <dd>"first-dialog-opened"<br />"last-dialog-closed"</dd>
 
   <dt>FButton</dt>
   <dd>"clicked"</dd>
