@@ -84,7 +84,7 @@ The following example creates an empty 30&times;10 character dialog.
 ```cpp
 #include <final/final.h>
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   finalcut::FApplication app(argc, argv);
   finalcut::FDialog dialog(&app);
@@ -219,7 +219,7 @@ you have to implement storage deallocation yourself.
 
 using namespace finalcut;
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
 
@@ -383,7 +383,7 @@ class dialogWidget : public FDialog
     int id{0};
 };
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   dialogWidget dialog(&app);
@@ -499,8 +499,7 @@ class dialogWidget final : public FDialog
     FLabel loadavg_label{this};
 };
 
-
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   extendedApplication app(argc, argv);
   dialogWidget dialog(&app);
@@ -755,7 +754,7 @@ void cb_changeText (const FButton& button, FLabel& label)
   label.redraw();
 }
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   FDialog dialog(&app);
@@ -809,7 +808,7 @@ g++ callback-function.cpp -o callback-function -O2 -lfinal
 
 using namespace finalcut;
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   FDialog dialog(&app);
@@ -900,7 +899,7 @@ class dialogWidget : public FDialog
     FButton button{"&Quit", this};
 };
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   dialogWidget dialog(&app);
@@ -1026,7 +1025,7 @@ class dialogWidget : public FDialog
     FButton minus {"&-", this};
 };
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   dialogWidget dialog(&app);
@@ -1301,7 +1300,7 @@ class dialogWidget : public FDialog
     FButton button{"&Bottom", this};
 };
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   dialogWidget dialog(&app);
@@ -1379,11 +1378,11 @@ class dialogWidget : public FDialog
       scrollview.setScrollSize(FSize{60, 27});
       // Attention: getColorTheme() requires an initialized terminal
       const auto& wc = getColorTheme();
-      setColor (wc->label_inactive_fg, wc->dialog_bg);
+      setColor (wc->label.inactive_fg, wc->dialog.bg);
       scrollview.clearArea();
-      FColorPair red (FColor::LightRed, wc->dialog_bg);
-      FColorPair black (FColor::Black, wc->dialog_bg);
-      FColorPair cyan (FColor::Cyan, wc->dialog_bg);
+      FColorPair red (FColor::LightRed, wc->dialog.bg);
+      FColorPair black (FColor::Black, wc->dialog.bg);
+      FColorPair cyan (FColor::Cyan, wc->dialog.bg);
 
       static std::vector<direction> d
       {
@@ -1433,7 +1432,7 @@ class dialogWidget : public FDialog
     FScrollView scrollview{this};
 };
 
-int main (int argc, char* argv[])
+auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   app.initTerminal();  // Terminal initialization
