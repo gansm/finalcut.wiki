@@ -1,1 +1,1 @@
-redirect_to: User-Themes
+redirect_to: https://github.com/gansm/finalcut/wiki/User-Themes
