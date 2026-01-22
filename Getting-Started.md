@@ -302,6 +302,9 @@ if available) visible.
 return app.exec();
 ```
 The last line calls `exec()` to start the application and to return
-the result to the operating system. The started application enters
-the main event loop. This loop does not end until the window is
-closed.
+the result to the operating system. The application then enters its
+[main event loop](Event-Processing#event-processing), processing all
+events, including user interactions with the TUI, until the window closes.
+
+> [!NOTE]
+> Each FINAL CUT application has exactly one main event loop.
