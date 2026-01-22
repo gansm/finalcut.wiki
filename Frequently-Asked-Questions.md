@@ -100,8 +100,7 @@ You need three things:
 
     * libglib2.0-dev
     * libstdc++-6-dev
-    * libtinfo-dev
-    * libncurses5-dev
+    * libncurses-dev
     * libgpm-dev
 
 
