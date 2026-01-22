@@ -99,7 +99,7 @@ You need three things:
     packages:*
 
     * libglib2.0-dev
-    * libstdc++-6-dev
+    * g++
     * libncurses-dev
     * libgpm-dev
 
