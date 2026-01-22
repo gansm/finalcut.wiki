@@ -103,6 +103,10 @@ You need three things:
     * libncurses-dev
     * libgpm-dev
 
+    *For example, for Ubuntu 25.10 
+```bash
+  sudo apt install -y git dh-autoreconf libglib2.0-dev libncurses-dev libgpm-dev g++ make autoconf-archive
+```
 
 How to compile FINAL CUT without GPM support?
 ---------------------------------------------
