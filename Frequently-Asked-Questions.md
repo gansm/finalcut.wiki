@@ -103,10 +103,18 @@ You need three things:
     * libncurses-dev
     * libgpm-dev
 
-    ### build-dep    
-    *Tested on Ubuntu 25.10*
+How to build in Ubuntu?
+-------------------------------------
+   
+Tested on Ubuntu 25.10
 ```bash
-  sudo apt install -y git dh-autoreconf libglib2.0-dev libncurses-dev libgpm-dev g++ make autoconf-archive
+sudo apt install -y git dh-autoreconf libglib2.0-dev libncurses-dev libgpm-dev g++ make autoconf-archive
+git clone https://github.com/gansm/finalcut.git
+cd finalcut
+autoreconf --install --force
+./configure --prefix=/usr
+make -j$(( $(nproc) + 1))
+sudo make install
 ```
 
 How to compile FINAL CUT without GPM support?
