@@ -302,8 +302,10 @@ if available) visible.
 return app.exec();
 ```
 The last line calls `exec()` to start the application and to return
-the result to the operating system. The application then enters its
-[main event loop](Event-Processing#event-processing), processing all
+the result to the operating system. The return value can be
+EXIT_SUCCESS (0), EXIT_FAILURE (1), or any other value specified by
+`FApplication::exit(int retcode)`. The application then enters its
+[main event loop](event-processing.md#event-processing), processing all
 events, including user interactions with the TUI, until the window closes.
 
 > [!NOTE]
