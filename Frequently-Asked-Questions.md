@@ -75,17 +75,24 @@ You need three things:
 
 1. C++ compiler like GCC (g++) or Clang (clang++).
 
+   > *In a Debian-based distribution it would be
+   > the following packages:*
+   >
+   > * g++<br />*or*
+   > * clang
+
 2. The GNU building tools
 
-    *For example, in a Debian-based distribution it would be 
-    the following packages:*
-
-    * autotools-dev
-    * automake
-    * autoconf
-    * autoconf-archive
-    * libtool
-    * pkg-config
+   > *In a Debian-based distribution it would be 
+   > the following packages:*
+   >
+   > * autoconf
+   > * autoconf-archive
+   > * automake
+   > * autotools-dev
+   > * libtool
+   > * make
+   > * pkg-config
 
 3. Development packages for the following libraries:
 
@@ -93,29 +100,15 @@ You need three things:
     * C++ standard library
     * Termcap library *(mostly part of the curses library)*
     * General Purpose Mouse library *(optional, only if you need 
-      mouse support on the Linux console)*
+      mouse support on the Linux console)*<br /><br />
 
-    *For example, in a Debian-based distribution it would be the following 
-    packages:*
+    > *In a Debian-based distribution it would be
+    > the following packages:*
+    > 
+    > * libglib2.0-dev
+    > * libgpm-dev
+    > * libncurses-dev
 
-    * libglib2.0-dev
-    * g++
-    * libncurses-dev
-    * libgpm-dev
-
-How to build in Ubuntu?
--------------------------------------
-   
-Tested on Ubuntu 25.10
-```bash
-sudo apt install -y git dh-autoreconf libglib2.0-dev libncurses-dev libgpm-dev g++ make autoconf-archive
-git clone https://github.com/gansm/finalcut.git
-cd finalcut
-autoreconf --install --force
-./configure --prefix=/usr
-make -j$(( $(nproc) + 1))
-sudo make install
-```
 
 How to compile FINAL CUT without GPM support?
 ---------------------------------------------
