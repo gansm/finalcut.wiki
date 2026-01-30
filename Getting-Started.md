@@ -268,7 +268,7 @@ object before you can create a widgets object.
 > | :------------------------- | :------------------------ |
 > | -h, --help                 | Display the help options  |
 > | --encoding=*&lt;MODE&gt;*  | Sets the character encoding mode.<br />*&lt;MODE&gt;* can be one of *utf8*, *vt100*, *pc* or *ascii* |
-> | --log-file=*&lt;FILE&gt;*  | Writes log output to the file *&lt;FILE&gt;*.<br /> `std::clog << "A debug message\n";` creates a log line in this file.<br />To view the output in another terminal, run `tail -f <FILE>`.|
+> | --log-file=*&lt;FILE&gt;*  | Writes log output to the file *&lt;FILE&gt;*.<br /> `std::clog << "A debug message\n";` creates a log line in this file. To view the output in another terminal, run `tail -f <FILE>`.|
 > | --no-mouse                 | Disable mouse support |
 > | --no-optimized-cursor      | Disable cursor optimization |
 > | --no-terminal-detection    | Disable terminal detection |
