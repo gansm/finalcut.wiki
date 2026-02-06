@@ -1,4 +1,4 @@
-List And Data Widgets
+List and Data Widgets
 =====================
 
 FComboBox
