@@ -1,5 +1,5 @@
-Control Widgets
-===============
+Indicator Widgets
+=================
 
 FLabel
 -------
