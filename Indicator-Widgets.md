@@ -1,6 +1,11 @@
 Indicator Widgets
 =================
 
+Indicator widgets are visual components that display system status,
+metrics, or conditions, giving users essential information during
+operation.
+
+
 FBusyIndicator
 --------------
 
