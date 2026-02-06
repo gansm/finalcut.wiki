@@ -30,7 +30,7 @@
   * [Lengths](https://github.com/gansm/finalcut/wiki/Widget-Layout#lengths)
   * [Areas](https://github.com/gansm/finalcut/wiki/Widget-Layout#areas)
   * [Dynamic layout](https://github.com/gansm/finalcut/wiki/Widget-Layout#dynamic-layout)
-* [Container Widgets](https://github.com/gansm/finalcut/wiki/Control-Widgets#control-widgets)
+* [Control Widgets](https://github.com/gansm/finalcut/wiki/Control-Widgets#control-widgets)
   * [FButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#fbutton)
   * [FLineEdit](https://github.com/gansm/finalcut/wiki/Control-Widgets#flineedit)
   * [FScrollbar](https://github.com/gansm/finalcut/wiki/Control-Widgets#fscrollbar)
