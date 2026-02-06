@@ -35,7 +35,7 @@
   * [FLineEdit](https://github.com/gansm/finalcut/wiki/Control-Widgets#flineedit)
   * [FScrollbar](https://github.com/gansm/finalcut/wiki/Control-Widgets#fscrollbar)
   * [FSpinBox](https://github.com/gansm/finalcut/wiki/Control-Widgets#fspinbox)
-  * [FToggleButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#ftogglebutton)
+  * [FToggleButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#ftogglebutton-based-widgets)
     * [FCheckBox](https://github.com/gansm/finalcut/wiki/Control-Widgets#fcheckbox)
     * [FRadionButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#FRadionButton)
     * [FSwitch](https://github.com/gansm/finalcut/wiki/Control-Widgets#FSwitch)
