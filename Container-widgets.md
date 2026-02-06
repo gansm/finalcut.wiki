@@ -1,6 +1,10 @@
 Container widgets
 =================
 
+Container widgets are meta-structure components used to group,
+organize, and position other widgets within a layout.
+
+
 FButtonGroup
 ------------
 
