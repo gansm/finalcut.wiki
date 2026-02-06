@@ -1,25 +1,25 @@
 Indicator Widgets
 =================
 
-FLabel
+FBusyIndicator
 -------
 
 ...
 
 
-FToolTip
+FLabel
 ---------
 
 ...
 
 
-FBusyIndicator
+FProgressbar
 ----------
 
 ...
 
 
-FProgressbar
+FToolTip
 --------
 
 ...
