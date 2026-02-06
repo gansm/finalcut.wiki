@@ -2,19 +2,19 @@ Indicator Widgets
 =================
 
 FBusyIndicator
--------
+--------------
 
 ...
 
 
 FLabel
----------
+------
 
 ...
 
 
 FProgressbar
-----------
+------------
 
 ...
 
