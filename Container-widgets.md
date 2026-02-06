@@ -21,7 +21,7 @@ FMenu
 This is a container for `FMenuItem`, `FMenu`, `FCheckMenuItem` and `FRadioMenuItem` widgets...
 
 
-Scroll view
+FScrollView
 -----------
 
 The scroll view of the `FScrollView` class allows users to view content 
