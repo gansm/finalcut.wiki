@@ -10,7 +10,7 @@ Table of Contents
 * [Widget layout](https://github.com/gansm/finalcut/wiki/Widget-Layout#widget-layout)
 * [Control Widgets](https://github.com/gansm/finalcut/wiki/Control-Widgets#control-widgets)
 * [Indicator Widgets](https://github.com/gansm/finalcut/wiki/indicator-Widgets#indicator-widgets)
-* [List And Data Widgets](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#list-and-data-widgets)
+* [List and Data Widgets](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#list-and-data-widgets)
 * [Container Widgets](https://github.com/gansm/finalcut/wiki/Container-widgets#container-widgets)
 * [Window Widgets](https://github.com/gansm/finalcut/wiki/Window-widgets#window-widgets)
 * [User Theme](https://github.com/gansm/finalcut/wiki/User-Themes#user-themes)
