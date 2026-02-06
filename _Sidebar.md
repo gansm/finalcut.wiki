@@ -44,7 +44,7 @@
   * [FLabel](https://github.com/gansm/finalcut/wiki/indicator-Widgets#flabel)
   * [FProgressbar](https://github.com/gansm/finalcut/wiki/indicator-Widgets#fprogressbar)
   * [FToolTip](https://github.com/gansm/finalcut/wiki/indicator-Widgets#ftooltip)
-* [List And Data Widgets](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#list-and-data-widgets)
+* [List and Data Widgets](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#list-and-data-widgets)
   * [FComboBox](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#fcombobox)
   * [FListBox](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#flistbox)
   * [FListView](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#flistview)
