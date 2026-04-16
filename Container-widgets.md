@@ -31,7 +31,7 @@ FScrollView
 The scroll view of the `FScrollView` class allows users to view content 
 that is larger than the visible area. The `FScrollView` widget displays 
 the horizontal and vertical scroll bar by default, only if the content size 
-requires it. You can controll this behavior by the two methods 
+requires it. You can control this behavior by the two methods 
 `setHorizontalScrollBarMode()` and `setVerticalScrollBarMode()`.
 
 ```cpp
