@@ -39,7 +39,7 @@ FToggleButton based widgets
 ...
 
 
-#### FRadionButton
+#### FRadioButton
 
 ...
 
