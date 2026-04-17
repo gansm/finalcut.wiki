@@ -37,7 +37,7 @@
   * [FSpinBox](https://github.com/gansm/finalcut/wiki/Control-Widgets#fspinbox)
   * [FToggleButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#ftogglebutton-based-widgets)
     * [FCheckBox](https://github.com/gansm/finalcut/wiki/Control-Widgets#fcheckbox)
-    * [FRadionButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#FRadionButton)
+    * [FRadioButton](https://github.com/gansm/finalcut/wiki/Control-Widgets#FRadioButton)
     * [FSwitch](https://github.com/gansm/finalcut/wiki/Control-Widgets#FSwitch)
 * [Indicator Widgets](https://github.com/gansm/finalcut/wiki/indicator-Widgets#indicator-widgets)
   * [FBusyIndicator](https://github.com/gansm/finalcut/wiki/indicator-Widgets#fbusyindicator)
