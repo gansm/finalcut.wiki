@@ -256,7 +256,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-user-event.cpp.png" alt="user-event.cpp"><br />
-  <figcaption>Figure 6.  User event generation</figcaption>
+  <figcaption>Figure 1:  User event generation</figcaption>
 </figure>
 <br /><br />
 
