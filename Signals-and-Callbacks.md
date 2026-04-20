@@ -262,7 +262,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-callback-function.cpp.png" alt="callback-function.cpp"><br />
-  <figcaption>Figure 7.  Button with a callback function</figcaption>
+  <figcaption>Figure 1:  Button with a callback function</figcaption>
 </figure>
 <br /><br />
 
@@ -327,7 +327,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-callback-lambda.cpp.png" alt="callback-lambda.cpp"><br />
-  <figcaption>Figure 8.  Button with lambda expression callback.</figcaption>
+  <figcaption>Figure 2:  Button with lambda expression callback.</figcaption>
 </figure>
 <br /><br />
 
@@ -392,7 +392,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-callback-method.cpp.png" alt="callback-method.cpp"><br />
-  <figcaption>Figure 9.  Button with a callback method</figcaption>
+  <figcaption>Figure 3:  Button with a callback method</figcaption>
 </figure>
 <br /><br />
 
@@ -520,7 +520,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-emit-signal.cpp.png" alt="emit-signal.cpp"><br />
-  <figcaption>Figure 10.  Callbacks with custom signals</figcaption>
+  <figcaption>Figure 4:  Callbacks with custom signals</figcaption>
 </figure>
 <br /><br />
 
