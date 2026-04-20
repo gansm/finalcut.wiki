@@ -318,7 +318,7 @@ palette of terminals that cannot reset to default values with escape
 sequences.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme-vga-palette.svg" alt="VGA palette"><br />
-  <figcaption>Figure 1.  VGA palette</figcaption>
+  <figcaption>Figure 1:  VGA palette</figcaption>
 </figure>
 <br /><br />
 
@@ -327,7 +327,7 @@ the eight-color widget theme `default8ColorTheme`. It is for terminals
 that cannot display more than eight colors.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme-fc8-palette.svg" alt="FINAL CUT 8-color palette"><br />
-  <figcaption>Figure 2.  FINAL CUT 8-color palette</figcaption>
+  <figcaption>Figure 2:  FINAL CUT 8-color palette</figcaption>
 </figure>
 <br /><br />
 
@@ -335,7 +335,7 @@ The FINAL CUT palette `default16ColorPalette` is the default 16-color
 palette. It is optimized for the widget color theme `default16ColorTheme`.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme-fc16-palette.svg" alt="FINAL CUT 16-color palette"><br />
-  <figcaption>Figure 3.  FINAL CUT 16-color palette</figcaption>
+  <figcaption>Figure 3:  FINAL CUT 16-color palette</figcaption>
 </figure>
 <br /><br />
 
@@ -344,7 +344,7 @@ adjusted for the widget color themes `default8ColorDarkTheme` and
 `default16ColorDarkTheme`.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme-fc16-dark-palette.svg" alt="FINAL CUT 16-color dark palette"><br />
-  <figcaption>Figure 4.  FINAL CUT 16-color dark palette</figcaption>
+  <figcaption>Figure 4:  FINAL CUT 16-color dark palette</figcaption>
 </figure>
 <br /><br />
 
@@ -353,7 +353,7 @@ In the following example, we want to create the palette them
 in which we implement the new palette class.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme-bee-palette.svg" alt="Bee palette"><br />
-  <figcaption>Figure 6.  Bee palette</figcaption>
+  <figcaption>Figure 5:  Bee palette</figcaption>
 </figure>
 <br /><br />
 
@@ -415,7 +415,7 @@ the widget color theme and the color palette theme. In the main function of
 your application, the object instances of both classes are created and set.
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/user-theme.png" alt="User theme example"><br />
-  <figcaption>Figure 7.  User theme example</figcaption>
+  <figcaption>Figure 6:  User theme example</figcaption>
 </figure>
 <br /><br />
 
