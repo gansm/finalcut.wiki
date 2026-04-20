@@ -25,7 +25,7 @@ If you want to ignore padding spaces, you have to force this with the
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-coordinates.svg" alt="widget coordinates"><br />
-  <figcaption>Figure 11.  Widget coordinates</figcaption>
+  <figcaption>Figure 1:  Widget coordinates</figcaption>
 </figure>
 <br /><br />
 
@@ -76,7 +76,7 @@ methods.
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-lengths.svg" alt="widget lengths"><br />
-  <figcaption>Figure 12.  Width and height of a widget</figcaption>
+  <figcaption>Figure 2:  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
 
@@ -130,7 +130,7 @@ absolute geometry values as a `FRect` object, you can call the method
 
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-geometry.svg" alt="widget geometry"><br />
-  <figcaption>Figure 13.  Geometry of widgets</figcaption>
+  <figcaption>Figure 3:  Geometry of widgets</figcaption>
 </figure>
 <br /><br />
 
@@ -262,7 +262,7 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-size-adjustment.cpp.png" alt="size-adjustment.cpp"><br />
-  <figcaption>Figure 14.  Dynamic layout</figcaption>
+  <figcaption>Figure 4:  Dynamic layout</figcaption>
 </figure>
 <br /><br />
 
