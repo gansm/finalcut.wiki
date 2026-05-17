@@ -9,7 +9,7 @@ Table of Contents
 * [Signals and Callbacks](https://github.com/gansm/finalcut/wiki/Signals-and-Callbacks#signals-and-callbacks)
 * [Widget layout](https://github.com/gansm/finalcut/wiki/Widget-Layout#widget-layout)
 * [Control Widgets](https://github.com/gansm/finalcut/wiki/Control-Widgets#control-widgets)
-* [Indicator Widgets](https://github.com/gansm/finalcut/wiki/indicator-Widgets#indicator-widgets)
+* [Display Widgets](https://github.com/gansm/finalcut/wiki/display-Widgets#display-widgets)
 * [List and Data Widgets](https://github.com/gansm/finalcut/wiki/list-and-data-widgets#list-and-data-widgets)
 * [Container Widgets](https://github.com/gansm/finalcut/wiki/Container-widgets#container-widgets)
 * [Window Widgets](https://github.com/gansm/finalcut/wiki/Window-widgets#window-widgets)
