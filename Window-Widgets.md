@@ -1,9 +1,10 @@
 Window Widgets
 ==============
 
-Window widgets are independent rectangular windows based on 
-an `FVTerm::FTermArea` object that can be moved freely on the terminal.
-Other widgets can be placed inside.
+Window widgets are independent, rectangular windows derived from an 
+`FVTerm::FTermArea` object. They can be moved freely across the terminal 
+and contain other widgets.
+
 
 
 FDialog
