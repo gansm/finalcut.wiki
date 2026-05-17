@@ -1,7 +1,7 @@
 Container widgets
 =================
 
-Container widgets are meta-structure components used to group,
+Container widgets are meta-structure components used to group, 
 organize, and position other widgets within a layout.
 
 
@@ -67,10 +67,10 @@ in the frame than the height allows.
 
 using namespace finalcut;
 
-class dialogWidget : public FDialog
+class DialogWidget : public FDialog
 {
   public:
-    explicit dialogWidget (FWidget* parent = nullptr)
+    explicit DialogWidget (FWidget* parent = nullptr)
       : FDialog{parent}
     {
       scrollview.setGeometry(FPoint{1, 1}, FSize{22, 11});
@@ -108,7 +108,7 @@ class dialogWidget : public FDialog
         btn->addCallback
         (
           "clicked",
-          this, &dialogWidget::cb_button, std::get<2>(b)
+          this, &DialogWidget::cb_button, std::get<2>(b)
         );
       }
     }
@@ -135,7 +135,7 @@ auto main (int argc, char* argv[]) -> int
 {
   FApplication app(argc, argv);
   app.initTerminal();  // Terminal initialization
-  dialogWidget dialog(&app);
+  DialogWidget dialog(&app);
   FWidget::setMainWidget(&dialog);
   dialog.show();
   return app.exec();
@@ -143,12 +143,12 @@ auto main (int argc, char* argv[]) -> int
 ```
 <figure class="image">
   <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/running-scrollview.cpp.png" alt="scrollview.cpp"><br />
-  <figcaption>Figure 15.  Dialog with a scrolling viewport</figcaption>
+  <figcaption>Figure 1:  Dialog with a scrolling viewport</figcaption>
 </figure>
 <br /><br />
 
 > [!NOTE]
-> You can close the dialog with the mouse, 
+> To close the dialog, use the mouse or press 
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
@@ -157,6 +157,7 @@ the above program with gcc:
 ```bash
 g++ scrollview.cpp -o scrollview -O2 -lfinal -std=c++14
 ```
+
 
 FStatusBar
 ----------
