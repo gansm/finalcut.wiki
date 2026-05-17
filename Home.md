@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-<!-- TOC -->
+<!-- toc -->
 * [Getting Started](https://github.com/gansm/finalcut/wiki/Getting-Started#getting-started-with-the-final-cut-widget-toolkit)
 * [Mouse control](https://github.com/gansm/finalcut/wiki/Mouse-control#title-bar-actions-on-mouse-clicks)
 * [Memory Management](https://github.com/gansm/finalcut/wiki/Memory-Management#memory-management)
@@ -15,5 +15,5 @@ Table of Contents
 * [Window Widgets](https://github.com/gansm/finalcut/wiki/Window-widgets#window-widgets)
 * [User Theme](https://github.com/gansm/finalcut/wiki/User-Themes#user-themes)
 * [FAQ](https://github.com/gansm/finalcut/wiki/Frequently-Asked-Questions#frequently-asked-questions)
-<!-- /TOC -->
+<!-- endtoc -->
 
