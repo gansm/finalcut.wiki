@@ -148,10 +148,10 @@ auto main (int argc, char* argv[]) -> int
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
-Save the code as *timer.cpp* and compile it using the following GCC
+Save the code as *timer.cpp* and compile it using the following 
 command:
 ```bash
-g++ timer.cpp -o timer -O2 -lfinal -std=c++14
+c++ timer.cpp -o timer -O2 -lfinal -std=c++14
 ```
 
 
@@ -268,7 +268,7 @@ auto main (int argc, char* argv[]) -> int
 
 
 After entering the source code in *user-event.cpp* you can compile
-the above program with gcc:
+the above program with:
 ```bash
-g++ user-event.cpp -o user-event -O2 -lfinal -std=c++14
+c++ user-event.cpp -o user-event -O2 -lfinal -std=c++14
 ```
