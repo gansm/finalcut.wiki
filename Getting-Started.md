@@ -135,9 +135,9 @@ into your own projects.
    Save the code as *dialog.cpp* to get started.
 
 3. Compile and run:<br />
-   Use g++ to build the executable:<br />
+   Use c++ to build the executable:<br />
    ```bash
-   g++ dialog.cpp -o my-dialog -O2 -lfinal
+   c++ dialog.cpp -o my-dialog -O2 -lfinal
    ```
    After building, run it with:
    ```bash
@@ -151,7 +151,7 @@ Compile the source file using GCC and
 [pkg-config](https://en.wikipedia.org/wiki/Pkg-config) with this
 command. Ensure the current directory contains the source code file.
 ```bash
-g++ dialog.cpp -o my-dialog `pkg-config --libs finalcut`
+c++ dialog.cpp -o my-dialog `pkg-config --libs finalcut`
 ```
 You can now run the *my-dialog* executable.
 
