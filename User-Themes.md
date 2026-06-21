@@ -510,8 +510,8 @@ auto main (int argc, char* argv[]) -> int
 ```
 
 
-Save the code as *theme.cpp* and compile it using the following GCC
+Save the code as *theme.cpp* and compile it using the following 
 command:
 ```bash
-g++ theme.cpp -o theme -O2 -lfinal -std=c++14
+c++ theme.cpp -o theme -O2 -lfinal -std=c++14
 ```
