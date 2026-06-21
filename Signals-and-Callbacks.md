@@ -271,10 +271,10 @@ auto main (int argc, char* argv[]) -> int
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
-Save the code as *callback-function.cpp* and compile it using the
-following GCC command:
+Save the code as *callback-function.cpp* and compile it using the 
+following command:
 ```bash
-g++ callback-function.cpp -o callback-function -O2 -lfinal
+c++ callback-function.cpp -o callback-function -O2 -lfinal
 ```
 &nbsp;
 
@@ -336,10 +336,10 @@ auto main (int argc, char* argv[]) -> int
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
-Save the code as *callback-lambda.cpp* and compile it using the
-following GCC command:
+Save the code as *callback-lambda.cpp* and compile it using the 
+following command:
 ```bash
-g++ callback-lambda.cpp -o callback-lambda -O2 -lfinal -std=c++14
+c++ callback-lambda.cpp -o callback-lambda -O2 -lfinal -std=c++14
 ```
 &nbsp;
 
@@ -401,10 +401,10 @@ auto main (int argc, char* argv[]) -> int
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
-Save the code as *callback-method.cpp* and compile it using the
-following GCC command:
+Save the code as *callback-method.cpp* and compile it using the 
+following command:
 ```bash
-g++ callback-method.cpp -o callback-method -O2 -lfinal -std=c++14
+c++ callback-method.cpp -o callback-method -O2 -lfinal -std=c++14
 ```
 &nbsp;
 
@@ -529,8 +529,8 @@ auto main (int argc, char* argv[]) -> int
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
 
-Save the code as *emit-signal.cpp* and compile it using the
-following GCC command:
+Save the code as *emit-signal.cpp* and compile it using the 
+following command:
 ```bash
-g++ emit-signal.cpp -o emit-signal -O2 -lfinal -std=c++14
+c++ emit-signal.cpp -o emit-signal -O2 -lfinal -std=c++14
 ```
