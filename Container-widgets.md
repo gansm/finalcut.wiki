@@ -153,9 +153,9 @@ auto main (int argc, char* argv[]) -> int
 
 
 After entering the source code in *scrollview.cpp* you can compile
-the above program with gcc:
+the above program with:
 ```bash
-g++ scrollview.cpp -o scrollview -O2 -lfinal -std=c++14
+c++ scrollview.cpp -o scrollview -O2 -lfinal -std=c++14
 ```
 
 
