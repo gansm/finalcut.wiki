@@ -104,6 +104,7 @@ auto main (int argc, char* argv[]) -> int
   <figcaption>Figure 3:  A blank dialog</figcaption>
 </figure>
 <br /><br />
+
 > [!NOTE]
 > To close the dialog, use the mouse or press 
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
