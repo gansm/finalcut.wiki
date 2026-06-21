@@ -74,8 +74,8 @@ auto main (int argc, char* argv[]) -> int
 > To close the dialog, use the mouse or press 
 > <kbd>Shift</kbd>+<kbd>F10</kbd> or <kbd>Ctrl</kbd>+<kbd>^</kbd>
 
-Save the code as *memory.cpp* and compile it using the following GCC
+Save the code as *memory.cpp* and compile it using the following 
 command:
 ```bash
-g++ memory.cpp -o memory -O2 -lfinal
+c++ memory.cpp -o memory -O2 -lfinal
 ```
