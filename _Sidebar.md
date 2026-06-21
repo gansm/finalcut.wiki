@@ -27,7 +27,7 @@
   * [Custom signals](https://github.com/gansm/finalcut/wiki/Signals-and-Callbacks#send-custom-signals)
 * [Widget layout](https://github.com/gansm/finalcut/wiki/Widget-Layout#widget-layout)
   * [Coordinates](https://github.com/gansm/finalcut/wiki/Widget-Layout#coordinates)
-  * [Lengths](https://github.com/gansm/finalcut/wiki/Widget-Layout#lengths)
+  * [Dimensions](https://github.com/gansm/finalcut/wiki/Widget-Layout#dimensions)
   * [Areas](https://github.com/gansm/finalcut/wiki/Widget-Layout#areas)
   * [Dynamic layout](https://github.com/gansm/finalcut/wiki/Widget-Layout#dynamic-layout)
 * [Control Widgets](https://github.com/gansm/finalcut/wiki/Control-Widgets#control-widgets)
