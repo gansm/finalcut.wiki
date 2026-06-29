@@ -2,6 +2,13 @@
 Getting Started with the FINAL CUT Widget Toolkit
 =================================================
 
+FINAL CUT is a C++ library designed for creating interactive, 
+text-based terminal applications. The process is straightforward: 
+first, create the widgets; next, arrange them inside a window; and 
+finally, start the event loop. The following sections and pages 
+provide a detailed description of this process.
+
+
 Basic functions
 ---------------
 
