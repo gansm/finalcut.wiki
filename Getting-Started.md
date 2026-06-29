@@ -12,9 +12,9 @@ provide a detailed description of this process.
 Basic functions
 ---------------
 
-FINAL CUT is a library for creating text-based terminal applications.
-It runs on several Unix-like platforms. FINAL CUT is released under 
-the terms of the GNU Lesser General Public License v3.0
+FINAL CUT is a free open-source C++ widget toolkit. It runs on several 
+Unix-like platforms. FINAL CUT is released under the terms of the GNU 
+Lesser General Public License v3.0 
 ([GNU LGPL v3](https://www.gnu.org/licenses/lgpl-3.0-standalone.html)),
 which allows flexible licensing of applications. FINAL CUT was written
 in the programming language [C++](https://en.wikipedia.org/wiki/C%2B%2B).
