@@ -5,7 +5,7 @@ The FINAL CUT title bar of dialog windows has different behaviors on mouse click
 
 <br />
 
-![](https://raw.githubusercontent.com/gansm/finalcut/main/doc/FDialog.svg)
+![](https://raw.githubusercontent.com/gansm/finalcut/main/doc/FDialog-mouse-control.svg)
 
 
 Clicking on the title bar
