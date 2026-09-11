@@ -74,7 +74,7 @@ widget_height = top_padding + client_height + bottom_padding
 </blockquote>
 
 <figure class="image">
-  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-lengths.svg" alt="widget lengths"><br />
+  <img src="https://raw.githubusercontent.com/gansm/finalcut/main/doc/widget-dimensions.svg" alt="widget dimensions"><br />
   <figcaption>Figure 2:  Width and height of a widget</figcaption>
 </figure>
 <br /><br />
